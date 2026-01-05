@@ -1,0 +1,50 @@
+version: '3.8'
+
+services:
+  # ------------------------------------------------
+  # 1. QGIS Server 
+  # ------------------------------------------------
+  qgis-server:
+    image: camptocamp/qgis-server:latest
+    container_name: qgis_server
+    restart: unless-stopped
+    environment:
+      # Configurações para otimizar logs e performance
+      - QGIS_SERVER_LOG_LEVEL=1
+      - QGIS_SERVER_PARALLEL_RENDERING=true
+      - QGIS_SERVER_MAX_THREADS=4
+      # Define que a URL base será https (importante por estar atrás de proxy)
+      - QGIS_SERVER_WMS_MAX_HEIGHT=5000
+      - QGIS_SERVER_WMS_MAX_WIDTH=5000
+    volumes:
+      # Mapeamos o volume de dados para dentro do container
+      - qgis_data:/io/data
+      # Plugins e fontes se necessário
+      - ./plugins:/io/plugins
+    networks:
+      - geonode_shared
+
+  # ------------------------------------------------
+  # 2. File Browser (Para você subir os projetos)
+  # ------------------------------------------------
+  qgis-filemanager:
+    image: filebrowser/filebrowser:latest
+    container_name: qgis_filemanager
+    restart: unless-stopped
+    volumes:
+      # Monta O MESMO volume do QGIS Server
+      - qgis_data:/srv
+      # Persistência do banco de dados de usuários do filebrowser
+      - ./filebrowser/filebrowser.db:/database/filebrowser.db
+      - ./filebrowser/settings.json:/.filebrowser.json
+    networks:
+      - geonode_shared
+
+volumes:
+  qgis_data:
+    name: qgis_projects_data
+
+networks:
+  geonode_shared:
+    external: true
+    name: geonode-shared-network
