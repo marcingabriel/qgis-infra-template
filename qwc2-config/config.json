@@ -1,0 +1,14 @@
+{
+  "services": {
+    "qgis": {
+      "url": "https://mapas.difft.com.br/ows"
+    }
+  },
+  "maps": [
+    {
+      "name": "simples",
+      "title": "Mapa de Teste",
+      "url": "https://mapas.difft.com.br/ows?MAP=/io/data/projects2/simples_teste.qgz"
+    }
+  ]
+}

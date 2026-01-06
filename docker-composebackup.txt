@@ -1,0 +1,75 @@
+version: '3.8'
+
+services:
+  # ------------------------------------------------
+  # 1. PostGIS - O Banco de Dados Central (ESSENCIAL PARA QFIELD)
+  # ------------------------------------------------
+  postgis:
+    image: postgis/postgis:15-3.3
+    container_name: qgis_db
+    restart: unless-stopped
+    ports:                 
+      - "5432:5432"        
+    environment:
+      - POSTGRES_USER=qgisuser
+      - POSTGRES_PASSWORD=qgispassword  # Troque por algo seguro
+      - POSTGRES_DB=geodata
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    networks:
+      - geonode_shared
+
+  # ------------------------------------------------
+  # 2. QGIS Server - O Backend OGC
+  # ------------------------------------------------
+  qgis-server:
+    image: camptocamp/qgis-server:3.34
+    container_name: qgis_server
+    restart: unless-stopped
+    environment:
+      - QGIS_SERVER_LOG_LEVEL=1
+    volumes:
+      - qgis_data:/io/data
+    networks:
+      - geonode_shared
+
+  # ------------------------------------------------
+  # 3. QWC2 - O Frontend Web (Usaremos a imagem Demo como base limpa)
+  # ------------------------------------------------
+  qwc2:
+    image: sourcepole/qwc-map-viewer:latest
+    container_name: qwc2_client
+    restart: unless-stopped
+    # --- ADICIONE ESTAS DUAS LINHAS ABAIXO ---
+    # Isso força o uWSGI a agir como um servidor HTTP normal na porta 9090
+    command: ["uwsgi", "--http-socket", ":9090", "--master", "--processes", "4", "--threads", "2", "--module", "server:app"] 
+    environment:
+    - QGIS_SERVER_URL=https://mapas.difft.com.br/ows
+    # Lembre-se de manter o volume comentado por enquanto
+    # volumes:
+    #   - ./qwc2-config:/qwc2
+    networks:
+      - geonode_shared
+
+  # ------------------------------------------------
+  # 4. File Browser - Para subir os .qgz
+  # ------------------------------------------------
+  qgis-filemanager:
+    image: filebrowser/filebrowser:latest
+    container_name: qgis_filemanager
+    restart: unless-stopped
+    volumes:
+      - qgis_data:/srv
+      - ./filebrowser/filebrowser.db:/database/filebrowser.db
+      - ./filebrowser/settings.json:/.filebrowser.json
+    networks:
+      - geonode_shared
+
+volumes:
+  qgis_data:
+  pg_data:
+
+networks:
+  geonode_shared:
+    external: true
+    name: geonode-shared-network

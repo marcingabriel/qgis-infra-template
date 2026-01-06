@@ -1,0 +1,23 @@
+{
+  "$schema": "https://github.com/qwc-services/qwc-legend-service/raw/2025-lts/schemas/qwc-legend-service.json",
+  "service": "legend",
+  "config": {
+    "legend_images_path": "/legends/",
+    "default_qgis_server_url": "http://qwc-qgis-server/ows/"
+  },
+  "resources": {
+    "wms_services": [
+      {
+        "name": "projects/simples_teste",
+        "root_layer": {
+          "name": "simples_teste",
+          "layers": [
+            {
+              "name": "ne_110m_admin_0_countries"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

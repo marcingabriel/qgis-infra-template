@@ -1,0 +1,539 @@
+{
+  "$schema": "https://github.com/qwc-services/qwc-feature-info-service/raw/2025-lts/schemas/qwc-feature-info-service.json",
+  "service": "feature-info",
+  "config": {
+    "data_service_url": "/api/v1/data/",
+    "skip_empty_attributes": false,
+    "default_qgis_server_url": "http://qwc-qgis-server/ows/"
+  },
+  "resources": {
+    "wms_services": [
+      {
+        "name": "projects/simples_teste",
+        "root_layer": {
+          "name": "simples_teste",
+          "title": "Untitled",
+          "layers": [
+            {
+              "name": "ne_110m_admin_0_countries",
+              "title": "ne_110m_admin_0_countries",
+              "attributes": [
+                {
+                  "name": "featurecla"
+                },
+                {
+                  "name": "scalerank"
+                },
+                {
+                  "name": "LABELRANK"
+                },
+                {
+                  "name": "SOVEREIGNT"
+                },
+                {
+                  "name": "SOV_A3"
+                },
+                {
+                  "name": "ADM0_DIF"
+                },
+                {
+                  "name": "LEVEL"
+                },
+                {
+                  "name": "TYPE"
+                },
+                {
+                  "name": "TLC"
+                },
+                {
+                  "name": "ADMIN"
+                },
+                {
+                  "name": "ADM0_A3"
+                },
+                {
+                  "name": "GEOU_DIF"
+                },
+                {
+                  "name": "GEOUNIT"
+                },
+                {
+                  "name": "GU_A3"
+                },
+                {
+                  "name": "SU_DIF"
+                },
+                {
+                  "name": "SUBUNIT"
+                },
+                {
+                  "name": "SU_A3"
+                },
+                {
+                  "name": "BRK_DIFF"
+                },
+                {
+                  "name": "NAME"
+                },
+                {
+                  "name": "NAME_LONG"
+                },
+                {
+                  "name": "BRK_A3"
+                },
+                {
+                  "name": "BRK_NAME"
+                },
+                {
+                  "name": "BRK_GROUP"
+                },
+                {
+                  "name": "ABBREV"
+                },
+                {
+                  "name": "POSTAL"
+                },
+                {
+                  "name": "FORMAL_EN"
+                },
+                {
+                  "name": "FORMAL_FR"
+                },
+                {
+                  "name": "NAME_CIAWF"
+                },
+                {
+                  "name": "NOTE_ADM0"
+                },
+                {
+                  "name": "NOTE_BRK"
+                },
+                {
+                  "name": "NAME_SORT"
+                },
+                {
+                  "name": "NAME_ALT"
+                },
+                {
+                  "name": "MAPCOLOR7"
+                },
+                {
+                  "name": "MAPCOLOR8"
+                },
+                {
+                  "name": "MAPCOLOR9"
+                },
+                {
+                  "name": "MAPCOLOR13"
+                },
+                {
+                  "name": "POP_EST"
+                },
+                {
+                  "name": "POP_RANK"
+                },
+                {
+                  "name": "POP_YEAR"
+                },
+                {
+                  "name": "GDP_MD"
+                },
+                {
+                  "name": "GDP_YEAR"
+                },
+                {
+                  "name": "ECONOMY"
+                },
+                {
+                  "name": "INCOME_GRP"
+                },
+                {
+                  "name": "FIPS_10"
+                },
+                {
+                  "name": "ISO_A2"
+                },
+                {
+                  "name": "ISO_A2_EH"
+                },
+                {
+                  "name": "ISO_A3"
+                },
+                {
+                  "name": "ISO_A3_EH"
+                },
+                {
+                  "name": "ISO_N3"
+                },
+                {
+                  "name": "ISO_N3_EH"
+                },
+                {
+                  "name": "UN_A3"
+                },
+                {
+                  "name": "WB_A2"
+                },
+                {
+                  "name": "WB_A3"
+                },
+                {
+                  "name": "WOE_ID"
+                },
+                {
+                  "name": "WOE_ID_EH"
+                },
+                {
+                  "name": "WOE_NOTE"
+                },
+                {
+                  "name": "ADM0_ISO"
+                },
+                {
+                  "name": "ADM0_DIFF"
+                },
+                {
+                  "name": "ADM0_TLC"
+                },
+                {
+                  "name": "ADM0_A3_US"
+                },
+                {
+                  "name": "ADM0_A3_FR"
+                },
+                {
+                  "name": "ADM0_A3_RU"
+                },
+                {
+                  "name": "ADM0_A3_ES"
+                },
+                {
+                  "name": "ADM0_A3_CN"
+                },
+                {
+                  "name": "ADM0_A3_TW"
+                },
+                {
+                  "name": "ADM0_A3_IN"
+                },
+                {
+                  "name": "ADM0_A3_NP"
+                },
+                {
+                  "name": "ADM0_A3_PK"
+                },
+                {
+                  "name": "ADM0_A3_DE"
+                },
+                {
+                  "name": "ADM0_A3_GB"
+                },
+                {
+                  "name": "ADM0_A3_BR"
+                },
+                {
+                  "name": "ADM0_A3_IL"
+                },
+                {
+                  "name": "ADM0_A3_PS"
+                },
+                {
+                  "name": "ADM0_A3_SA"
+                },
+                {
+                  "name": "ADM0_A3_EG"
+                },
+                {
+                  "name": "ADM0_A3_MA"
+                },
+                {
+                  "name": "ADM0_A3_PT"
+                },
+                {
+                  "name": "ADM0_A3_AR"
+                },
+                {
+                  "name": "ADM0_A3_JP"
+                },
+                {
+                  "name": "ADM0_A3_KO"
+                },
+                {
+                  "name": "ADM0_A3_VN"
+                },
+                {
+                  "name": "ADM0_A3_TR"
+                },
+                {
+                  "name": "ADM0_A3_ID"
+                },
+                {
+                  "name": "ADM0_A3_PL"
+                },
+                {
+                  "name": "ADM0_A3_GR"
+                },
+                {
+                  "name": "ADM0_A3_IT"
+                },
+                {
+                  "name": "ADM0_A3_NL"
+                },
+                {
+                  "name": "ADM0_A3_SE"
+                },
+                {
+                  "name": "ADM0_A3_BD"
+                },
+                {
+                  "name": "ADM0_A3_UA"
+                },
+                {
+                  "name": "ADM0_A3_UN"
+                },
+                {
+                  "name": "ADM0_A3_WB"
+                },
+                {
+                  "name": "CONTINENT"
+                },
+                {
+                  "name": "REGION_UN"
+                },
+                {
+                  "name": "SUBREGION"
+                },
+                {
+                  "name": "REGION_WB"
+                },
+                {
+                  "name": "NAME_LEN"
+                },
+                {
+                  "name": "LONG_LEN"
+                },
+                {
+                  "name": "ABBREV_LEN"
+                },
+                {
+                  "name": "TINY"
+                },
+                {
+                  "name": "HOMEPART"
+                },
+                {
+                  "name": "MIN_ZOOM"
+                },
+                {
+                  "name": "MIN_LABEL"
+                },
+                {
+                  "name": "MAX_LABEL"
+                },
+                {
+                  "name": "LABEL_X"
+                },
+                {
+                  "name": "LABEL_Y"
+                },
+                {
+                  "name": "NE_ID"
+                },
+                {
+                  "name": "WIKIDATAID"
+                },
+                {
+                  "name": "NAME_AR"
+                },
+                {
+                  "name": "NAME_BN"
+                },
+                {
+                  "name": "NAME_DE"
+                },
+                {
+                  "name": "NAME_EN"
+                },
+                {
+                  "name": "NAME_ES"
+                },
+                {
+                  "name": "NAME_FA"
+                },
+                {
+                  "name": "NAME_FR"
+                },
+                {
+                  "name": "NAME_EL"
+                },
+                {
+                  "name": "NAME_HE"
+                },
+                {
+                  "name": "NAME_HI"
+                },
+                {
+                  "name": "NAME_HU"
+                },
+                {
+                  "name": "NAME_ID"
+                },
+                {
+                  "name": "NAME_IT"
+                },
+                {
+                  "name": "NAME_JA"
+                },
+                {
+                  "name": "NAME_KO"
+                },
+                {
+                  "name": "NAME_NL"
+                },
+                {
+                  "name": "NAME_PL"
+                },
+                {
+                  "name": "NAME_PT"
+                },
+                {
+                  "name": "NAME_RU"
+                },
+                {
+                  "name": "NAME_SV"
+                },
+                {
+                  "name": "NAME_TR"
+                },
+                {
+                  "name": "NAME_UK"
+                },
+                {
+                  "name": "NAME_UR"
+                },
+                {
+                  "name": "NAME_VI"
+                },
+                {
+                  "name": "NAME_ZH"
+                },
+                {
+                  "name": "NAME_ZHT"
+                },
+                {
+                  "name": "FCLASS_ISO"
+                },
+                {
+                  "name": "TLC_DIFF"
+                },
+                {
+                  "name": "FCLASS_TLC"
+                },
+                {
+                  "name": "FCLASS_US"
+                },
+                {
+                  "name": "FCLASS_FR"
+                },
+                {
+                  "name": "FCLASS_RU"
+                },
+                {
+                  "name": "FCLASS_ES"
+                },
+                {
+                  "name": "FCLASS_CN"
+                },
+                {
+                  "name": "FCLASS_TW"
+                },
+                {
+                  "name": "FCLASS_IN"
+                },
+                {
+                  "name": "FCLASS_NP"
+                },
+                {
+                  "name": "FCLASS_PK"
+                },
+                {
+                  "name": "FCLASS_DE"
+                },
+                {
+                  "name": "FCLASS_GB"
+                },
+                {
+                  "name": "FCLASS_BR"
+                },
+                {
+                  "name": "FCLASS_IL"
+                },
+                {
+                  "name": "FCLASS_PS"
+                },
+                {
+                  "name": "FCLASS_SA"
+                },
+                {
+                  "name": "FCLASS_EG"
+                },
+                {
+                  "name": "FCLASS_MA"
+                },
+                {
+                  "name": "FCLASS_PT"
+                },
+                {
+                  "name": "FCLASS_AR"
+                },
+                {
+                  "name": "FCLASS_JP"
+                },
+                {
+                  "name": "FCLASS_KO"
+                },
+                {
+                  "name": "FCLASS_VN"
+                },
+                {
+                  "name": "FCLASS_TR"
+                },
+                {
+                  "name": "FCLASS_ID"
+                },
+                {
+                  "name": "FCLASS_PL"
+                },
+                {
+                  "name": "FCLASS_GR"
+                },
+                {
+                  "name": "FCLASS_IT"
+                },
+                {
+                  "name": "FCLASS_NL"
+                },
+                {
+                  "name": "FCLASS_SE"
+                },
+                {
+                  "name": "FCLASS_BD"
+                },
+                {
+                  "name": "FCLASS_UA"
+                },
+                {
+                  "name": "geometry"
+                },
+                {
+                  "name": "maptip"
+                }
+              ],
+              "display_field": "NAME"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

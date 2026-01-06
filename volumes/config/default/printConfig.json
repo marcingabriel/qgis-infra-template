@@ -1,0 +1,10 @@
+{
+  "$schema": "https://github.com/qwc-services/qwc-print-service/raw/2025-lts/schemas/qwc-print-service.json",
+  "service": "print",
+  "config": {
+    "ogc_service_url": "http://qwc-ogc-service:9090/"
+  },
+  "resources": {
+    "print_templates": []
+  }
+}

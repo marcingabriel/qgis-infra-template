@@ -1,50 +1,181 @@
 version: '3.8'
 
+x-qwc-service-variables: &qwc-service-variables
+  JWT_SECRET_KEY: 'MudeIssoParaAlgoSeguro'
+  JWT_COOKIE_CSRF_PROTECT: 'True'
+  JWT_COOKIE_SAMESITE: 'Lax'
+  JWT_COOKIE_SECURE: 'True'
+  #TENANT_HEADER: Tenant
+  # Configuração "Simples" (Modo Deus - Postgres)
+  PGSERVICEFILE: '/tmp/pg_service.conf'
+  PGSERVICE: 'qwc_configdb'
+  
 services:
-  # ------------------------------------------------
-  # 1. QGIS Server 
-  # ------------------------------------------------
-  qgis-server:
-    image: camptocamp/qgis-server:latest
-    container_name: qgis_server
+  # ----------------------------------------------------------------
+  # 1. BANCO DE CONFIGURAÇÃO DO QWC (O motor do sistema)
+  # ----------------------------------------------------------------
+  qwc-postgis:
+    image: sourcepole/qwc-base-db:16
+    container_name: qwc_config_db
+    environment:
+      POSTGRES_PASSWORD: 'postgres123'
+    volumes:
+      - ./volumes/db:/var/lib/postgresql/data
+      # IMPORTANTE: Descomentei isso. Ele cria a estrutura inicial que estava faltando!
+      - ./volumes/demo-data/setup-demo-data.sh:/docker-entrypoint-initdb.d/2_setup-demo-data.sh
+    networks:
+      - qwc_internal_net
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+
+  qwc-config-db-migrate:
+    image: sourcepole/qwc-base-db-migrate:latest-2025-lts
+    volumes:
+      - ./pg_service.conf:/tmp/pg_service.conf:ro
+    depends_on:
+      qwc-postgis:
+        condition: service_healthy
+    networks:
+      - qwc_internal_net
+    environment:
+      <<: *qwc-service-variables
+
+  # ----------------------------------------------------------------
+  # 2. SEUS COMPONENTES (Integração)
+  # ----------------------------------------------------------------
+  
+  # Seu banco de dados de Mapas (Geodata)
+  postgis-geodata:
+    image: postgis/postgis:15-3.3
+    container_name: qgis_db
     restart: unless-stopped
     environment:
-      # Configurações para otimizar logs e performance
-      - QGIS_SERVER_LOG_LEVEL=1
-      - QGIS_SERVER_PARALLEL_RENDERING=true
-      - QGIS_SERVER_MAX_THREADS=4
-      # Define que a URL base será https (importante por estar atrás de proxy)
-      - QGIS_SERVER_WMS_MAX_HEIGHT=5000
-      - QGIS_SERVER_WMS_MAX_WIDTH=5000
+      POSTGRES_USER: qgisuser
+      POSTGRES_PASSWORD: qgispassword
+      POSTGRES_DB: geodata
     volumes:
-      # Mapeamos o volume de dados para dentro do container
-      - qgis_data:/io/data
-      # Plugins e fontes se necessário
-      - ./plugins:/io/plugins
+      - pg_data:/var/lib/postgresql/data
     networks:
-      - geonode_shared
+      - qwc_internal_net # Precisa estar na mesma rede para o QGIS Server ver
 
-  # ------------------------------------------------
-  # 2. File Browser (Para você subir os projetos)
-  # ------------------------------------------------
+  # Seu Gerenciador de Arquivos
   qgis-filemanager:
     image: filebrowser/filebrowser:latest
     container_name: qgis_filemanager
     restart: unless-stopped
     volumes:
-      # Monta O MESMO volume do QGIS Server
       - qgis_data:/srv
-      # Persistência do banco de dados de usuários do filebrowser
       - ./filebrowser/filebrowser.db:/database/filebrowser.db
       - ./filebrowser/settings.json:/.filebrowser.json
     networks:
-      - geonode_shared
+      - qwc_internal_net
+      - geonode_net
+
+  # ----------------------------------------------------------------
+  # 3. SERVIÇOS QWC (Configurados para ler seus arquivos)
+  # ----------------------------------------------------------------
+
+  qwc-qgis-server:
+    image: sourcepole/qwc-qgis-server:3.34
+    container_name: qwc_qgis_server
+    environment:
+      QGIS_SERVER_LOG_LEVEL: 1
+      FCGID_EXTRA_ENV: 'PRINT_LAYOUT_DIR'
+      PRINT_LAYOUT_DIR: '/layouts'
+    networks:
+      - qwc_internal_net
+    volumes:
+      - qgis_data:/data:ro  # <--- Lê os projetos que você sobe no Filemanager
+      - ./pg_service.conf:/tmp/pg_service.conf:ro
+      - ./volumes/print-layouts:/layouts:ro
+
+  qwc-config-service:
+    image: sourcepole/qwc-config-generator:latest-2025-lts
+    environment:
+      <<: *qwc-service-variables
+      INPUT_CONFIG_PATH: '/srv/qwc_service/config-in'
+      OUTPUT_CONFIG_PATH: '/srv/qwc_service/config-out'
+      # Aponta para o container do server
+      QGIS_SERVER_URL: http://qwc-qgis-server/ows 
+    networks:
+      - qwc_internal_net   
+    volumes:
+      - ./volumes/config-in:/srv/qwc_service/config-in:ro
+      - ./volumes/config:/srv/qwc_service/config-out
+      - qgis_data:/data:ro # <--- Lê os projetos para gerar a config
+      - ./pg_service.conf:/tmp/pg_service.conf:ro
+
+  qwc-map-viewer:
+    image: sourcepole/qwc-map-viewer:latest-2025-lts
+    environment:
+      <<: *qwc-service-variables
+    networks:
+      - qwc_internal_net
+    volumes:
+      - ./pg_service.conf:/tmp/pg_service.conf:ro
+      - ./volumes/config:/srv/qwc_service/config:ro
+
+  qwc-admin-gui:
+    image: sourcepole/qwc-admin-gui:latest-2025-lts
+    environment:
+      <<: *qwc-service-variables
+      JWT_COOKIE_CSRF_PROTECT: 'False'
+    networks:
+      - qwc_internal_net   
+    volumes:
+      - ./pg_service.conf:/tmp/pg_service.conf:ro
+      - ./volumes/config:/srv/qwc_service/config:ro
+
+  qwc-auth-service:
+    image: sourcepole/qwc-db-auth:latest-2025-lts
+    environment:
+      <<: *qwc-service-variables
+    networks:
+      - qwc_internal_net
+    volumes:
+      - ./pg_service.conf:/tmp/pg_service.conf:ro
+      - ./volumes/config:/srv/qwc_service/config:ro
+
+  qwc-data-service:
+    image: sourcepole/qwc-data-service:latest-2025-lts
+    environment:
+      <<: *qwc-service-variables
+    networks:
+      - qwc_internal_net   
+    volumes:
+      - ./volumes/config:/srv/qwc_service/config:ro
+      - ./pg_service.conf:/tmp/pg_service.conf:ro
+
+  qwc-ogc-service:
+    image: sourcepole/qwc-ogc-service:latest-2025-lts
+    networks:
+      - qwc_internal_net 
+    environment:
+      <<: *qwc-service-variables
+    volumes:
+      - ./volumes/config:/srv/qwc_service/config:ro
+
+  # Gateway Interno (Nginx do QWC)
+  qwc-api-gateway:
+    image: nginx:1.27
+    container_name: qwc_api_gateway
+    networks:
+      - qwc_internal_net
+      - geonode_net # Para falar com seu Gateway Externo
+    volumes:
+      - ./api-gateway/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - qwc-postgis
+      - qwc-qgis-server
 
 volumes:
-  qgis_data:
-    name: qgis_projects_data
+  qgis_data: # Volume compartilhado (Projetos)
+  pg_data:   # Seus dados de mapa
 
 networks:
-  geonode_shared:
-    external: true
+  qwc_internal_net:
+    driver: bridge
+  geonode_net:
     name: geonode-shared-network
+    external: true
