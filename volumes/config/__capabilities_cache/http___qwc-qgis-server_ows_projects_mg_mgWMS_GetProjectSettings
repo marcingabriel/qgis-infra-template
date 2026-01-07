@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WMS_Capabilities xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.opengis.net/wms" xmlns:qgs="http://www.qgis.org/wms" xsi:schemaLocation="http://www.opengis.net/wms http://schemas.opengis.net/wms/1.3.0/capabilities_1_3_0.xsd http://www.opengis.net/sld http://schemas.opengis.net/sld/1.1.0/sld_capabilities.xsd http://www.qgis.org/wms http://qwc-qgis-server/ows/projects/mg/mg?SERVICE=WMS&amp;REQUEST=GetSchemaExtension" xmlns:sld="http://www.opengis.net/sld" version="1.3.0">
+ <Service>
+  <Name>WMS</Name>
+  <Title>Untitled</Title>
+  <KeywordList>
+   <Keyword vocabulary="ISO">infoMapAccessService</Keyword>
+  </KeywordList>
+  <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg"/>
+  <Fees>conditions unknown</Fees>
+  <AccessConstraints>None</AccessConstraints>
+ </Service>
+ <Capability>
+  <Request>
+   <GetCapabilities>
+    <Format>text/xml</Format>
+    <DCPType>
+     <HTTP>
+      <Get>
+       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?"/>
+      </Get>
+     </HTTP>
+    </DCPType>
+   </GetCapabilities>
+   <GetMap>
+    <Format>image/jpeg</Format>
+    <Format>image/png</Format>
+    <Format>image/png; mode=16bit</Format>
+    <Format>image/png; mode=8bit</Format>
+    <Format>image/png; mode=1bit</Format>
+    <Format>application/dxf</Format>
+    <DCPType>
+     <HTTP>
+      <Get>
+       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?"/>
+      </Get>
+     </HTTP>
+    </DCPType>
+   </GetMap>
+   <GetFeatureInfo>
+    <Format>text/plain</Format>
+    <Format>text/html</Format>
+    <Format>text/xml</Format>
+    <Format>application/vnd.ogc.gml</Format>
+    <Format>application/vnd.ogc.gml/3.1.1</Format>
+    <Format>application/json</Format>
+    <Format>application/geo+json</Format>
+    <DCPType>
+     <HTTP>
+      <Get>
+       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?"/>
+      </Get>
+     </HTTP>
+    </DCPType>
+   </GetFeatureInfo>
+   <sld:GetLegendGraphic>
+    <Format>image/jpeg</Format>
+    <Format>image/png</Format>
+    <Format>application/json</Format>
+    <DCPType>
+     <HTTP>
+      <Get>
+       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?"/>
+      </Get>
+     </HTTP>
+    </DCPType>
+   </sld:GetLegendGraphic>
+   <sld:DescribeLayer>
+    <Format>text/xml</Format>
+    <DCPType>
+     <HTTP>
+      <Get>
+       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?"/>
+      </Get>
+     </HTTP>
+    </DCPType>
+   </sld:DescribeLayer>
+   <qgs:GetStyles>
+    <Format>text/xml</Format>
+    <DCPType>
+     <HTTP>
+      <Get>
+       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?"/>
+      </Get>
+     </HTTP>
+    </DCPType>
+   </qgs:GetStyles>
+   <GetPrint>
+    <Format>svg</Format>
+    <Format>png</Format>
+    <Format>pdf</Format>
+    <DCPType>
+     <HTTP>
+      <Get>
+       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?"/>
+      </Get>
+     </HTTP>
+    </DCPType>
+   </GetPrint>
+  </Request>
+  <Exception>
+   <Format>XML</Format>
+  </Exception>
+  <sld:UserDefinedSymbolization InlineFeature="0" RemoteWFS="0" SupportSLD="1" UserStyle="1" UserLayer="0" RemoteWCS="0"/>
+  <Layer queryable="1">
+   <Title>Untitled</Title>
+   <KeywordList>
+    <Keyword vocabulary="ISO">infoMapAccessService</Keyword>
+   </KeywordList>
+   <CRS>CRS:84</CRS>
+   <CRS>EPSG:4326</CRS>
+   <CRS>EPSG:3857</CRS>
+   <EX_GeographicBoundingBox>
+    <westBoundLongitude>-51.046645</westBoundLongitude>
+    <eastBoundLongitude>-39.856053</eastBoundLongitude>
+    <southBoundLatitude>-22.921722</southBoundLatitude>
+    <northBoundLatitude>-14.233005</northBoundLatitude>
+   </EX_GeographicBoundingBox>
+   <BoundingBox minx="-5682486.524" CRS="EPSG:3857" miny="-2622554.859" maxx="-4436755.631" maxy="-1600962.351"/>
+   <BoundingBox minx="-22.921722" CRS="EPSG:4326" miny="-51.046645" maxx="-14.233005" maxy="-39.856053"/>
+   <TreeName></TreeName>
+   <Layer displayField="nomuf" geometryType="MultiPolygon" opacity="1" visibilityChecked="1" expanded="1" visible="1" queryable="1">
+    <Name>ide_1101_mg_unidade_federacao_pol</Name>
+    <Title>ide_1101_mg_unidade_federacao_pol</Title>
+    <CRS>CRS:84</CRS>
+    <CRS>EPSG:4326</CRS>
+    <CRS>EPSG:3857</CRS>
+    <EX_GeographicBoundingBox>
+     <westBoundLongitude>-51.046645</westBoundLongitude>
+     <eastBoundLongitude>-39.856053</eastBoundLongitude>
+     <southBoundLatitude>-22.921722</southBoundLatitude>
+     <northBoundLatitude>-14.233005</northBoundLatitude>
+    </EX_GeographicBoundingBox>
+    <BoundingBox minx="-5682486.524" CRS="EPSG:3857" miny="-2622554.859" maxx="-4436755.631" maxy="-1600962.351"/>
+    <BoundingBox minx="-22.921722" CRS="EPSG:4326" miny="-51.046645" maxx="-14.233005" maxy="-39.856053"/>
+    <Style>
+     <Name>padrão</Name>
+     <Title>padrão</Title>
+     <LegendURL>
+      <Format>image/png</Format>
+      <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?SERVICE=WMS&amp;VERSION=1.3.0&amp;REQUEST=GetLegendGraphic&amp;LAYER=ide_1101_mg_unidade_federacao_pol&amp;FORMAT=image/png&amp;STYLE=padrão&amp;SLD_VERSION=1.1.0"/>
+     </LegendURL>
+    </Style>
+    <TreeName>ide_1101_mg_unidade_federacao_pol</TreeName>
+    <Attributes>
+     <Attribute length="254" editType="" precision="0" typeName="String" comment="" name="nomuf" type="QString"/>
+     <Attribute length="254" editType="" precision="0" typeName="String" comment="" name="geocodigo" type="QString"/>
+    </Attributes>
+   </Layer>
+  </Layer>
+  <LayerDrawingOrder>ide_1101_mg_unidade_federacao_pol</LayerDrawingOrder>
+ </Capability>
+</WMS_Capabilities>

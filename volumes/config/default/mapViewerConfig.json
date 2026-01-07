@@ -98,6 +98,34 @@
             "code": "EPSG:31983",
             "proj": "+proj=utm +zone=23 +south +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs",
             "label": "SIRGAS 2000 / UTM zone 23S"
+          },
+          {
+            "code": "EPSG:3857",
+            "proj": "+proj=merc +a=6378137 +b=6378137 +lat_ts=0.0 +lon_0=0.0 +x_0=0.0 +y_0=0 +k=1.0 +units=m +nadgrids=@null +wktext +no_defs"
+          },
+          {
+            "code": "EPSG:4326",
+            "proj": "+proj=longlat +datum=WGS84 +no_defs"
+          },
+          {
+            "code": "EPSG:4674",
+            "proj": "+proj=longlat +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +no_defs",
+            "label": "SIRGAS 2000 (Geográfico)"
+          },
+          {
+            "code": "EPSG:31983",
+            "proj": "+proj=utm +zone=23 +south +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs",
+            "label": "SIRGAS 2000 / UTM zone 23S"
+          },
+          {
+            "code": "EPSG:31982",
+            "proj": "+proj=utm +zone=22 +south +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs",
+            "label": "SIRGAS 2000 / UTM zone 22S"
+          },
+          {
+            "code": "EPSG:31984",
+            "proj": "+proj=utm +zone=24 +south +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs",
+            "label": "SIRGAS 2000 / UTM zone 24S"
           }
         ],
         "plugins": {
@@ -648,15 +676,525 @@
               "application/json",
               "application/geo+json"
             ]
+          },
+          {
+            "id": "vicosa/vicosa_teste2",
+            "name": "vicosa/vicosa_teste2",
+            "title": "vicosa_teste2",
+            "description": "",
+            "wmsOnly": false,
+            "wms_name": "projects/vicosa/vicosa_teste2",
+            "url": "/ows/projects/vicosa/vicosa_teste2",
+            "attribution": {
+              "Title": null,
+              "OnlineResource": null
+            },
+            "abstract": "",
+            "keywords": "",
+            "onlineResource": "",
+            "contact": {
+              "person": null,
+              "organization": null,
+              "position": null,
+              "phone": null,
+              "email": null
+            },
+            "mapCrs": "EPSG:31983",
+            "bbox": {
+              "crs": "EPSG:4326",
+              "bounds": [
+                -43.006425,
+                -20.842252,
+                -42.752489,
+                -20.65425
+              ]
+            },
+            "initialBbox": {
+              "crs": "EPSG:4326",
+              "bounds": [
+                -43.006425,
+                -20.842252,
+                -42.752489,
+                -20.65425
+              ]
+            },
+            "sublayers": [
+              {
+                "name": "VicosaMG_LimiteMunicipal",
+                "title": "VicosaMG_LimiteMunicipal",
+                "visibility": true,
+                "geometryType": "MultiPolygon",
+                "category_sublayer": false,
+                "queryable": true,
+                "styles": {
+                  "padrão": "padrão"
+                },
+                "style": "padrão",
+                "displayField": "Id",
+                "opacity": 255,
+                "bbox": {
+                  "crs": "EPSG:4326",
+                  "bounds": [
+                    -43.006425,
+                    -20.842252,
+                    -42.752489,
+                    -20.65425
+                  ]
+                },
+                "dimensions": [],
+                "attribution": {
+                  "Title": null,
+                  "OnlineResource": null
+                }
+              }
+            ],
+            "expanded": true,
+            "drawingOrder": [
+              "VicosaMG_LimiteMunicipal"
+            ],
+            "externalLayers": [],
+            "backgroundLayers": [],
+            "searchProviders": [
+              "coordinates"
+            ],
+            "editConfig": {},
+            "thumbnail": "img/mapthumbs/default.jpg",
+            "availableFormats": [
+              "image/jpeg",
+              "image/png",
+              "image/png; mode=16bit",
+              "image/png; mode=8bit",
+              "image/png; mode=1bit",
+              "application/dxf"
+            ],
+            "infoFormats": [
+              "text/plain",
+              "text/html",
+              "text/xml",
+              "application/vnd.ogc.gml",
+              "application/vnd.ogc.gml/3.1.1",
+              "application/json",
+              "application/geo+json"
+            ]
+          },
+          {
+            "id": "bahia2/bahia2",
+            "name": "bahia2/bahia2",
+            "title": "bahia2",
+            "description": "",
+            "wmsOnly": false,
+            "wms_name": "projects/bahia2/bahia2",
+            "url": "/ows/projects/bahia2/bahia2",
+            "attribution": {
+              "Title": null,
+              "OnlineResource": null
+            },
+            "abstract": "",
+            "keywords": "",
+            "onlineResource": "",
+            "contact": {
+              "person": null,
+              "organization": null,
+              "position": null,
+              "phone": null,
+              "email": null
+            },
+            "mapCrs": "EPSG:4674",
+            "bbox": {
+              "crs": "EPSG:4326",
+              "bounds": [
+                -46.577285,
+                -18.348561,
+                -37.341146,
+                -8.53282
+              ]
+            },
+            "initialBbox": {
+              "crs": "EPSG:4326",
+              "bounds": [
+                -46.577285,
+                -18.348561,
+                -37.341146,
+                -8.53282
+              ]
+            },
+            "sublayers": [
+              {
+                "name": "BA_UF_2024",
+                "title": "BA_UF_2024",
+                "visibility": true,
+                "geometryType": "MultiPolygon",
+                "category_sublayer": false,
+                "queryable": true,
+                "styles": {
+                  "padrão": "padrão"
+                },
+                "style": "padrão",
+                "displayField": "CD_UF",
+                "opacity": 255,
+                "bbox": {
+                  "crs": "EPSG:4326",
+                  "bounds": [
+                    -46.577285,
+                    -18.348561,
+                    -37.341146,
+                    -8.53282
+                  ]
+                },
+                "dimensions": [],
+                "attribution": {
+                  "Title": null,
+                  "OnlineResource": null
+                }
+              }
+            ],
+            "expanded": true,
+            "drawingOrder": [
+              "BA_UF_2024"
+            ],
+            "externalLayers": [],
+            "backgroundLayers": [],
+            "searchProviders": [
+              "coordinates"
+            ],
+            "editConfig": {},
+            "thumbnail": "img/mapthumbs/default.jpg",
+            "availableFormats": [
+              "image/jpeg",
+              "image/png",
+              "image/png; mode=16bit",
+              "image/png; mode=8bit",
+              "image/png; mode=1bit",
+              "application/dxf"
+            ],
+            "infoFormats": [
+              "text/plain",
+              "text/html",
+              "text/xml",
+              "application/vnd.ogc.gml",
+              "application/vnd.ogc.gml/3.1.1",
+              "application/json",
+              "application/geo+json"
+            ]
+          },
+          {
+            "id": "bahia/bahia",
+            "name": "bahia/bahia",
+            "title": "bahia",
+            "description": "",
+            "wmsOnly": false,
+            "wms_name": "projects/bahia/bahia",
+            "url": "/ows/projects/bahia/bahia",
+            "attribution": {
+              "Title": null,
+              "OnlineResource": null
+            },
+            "abstract": "",
+            "keywords": "",
+            "onlineResource": "",
+            "contact": {
+              "person": null,
+              "organization": null,
+              "position": null,
+              "phone": null,
+              "email": null
+            },
+            "mapCrs": "EPSG:4674",
+            "bbox": {
+              "crs": "EPSG:4326",
+              "bounds": [
+                -46.577285,
+                -18.348561,
+                -37.341146,
+                -8.53282
+              ]
+            },
+            "initialBbox": {
+              "crs": "EPSG:4326",
+              "bounds": [
+                -46.577285,
+                -18.348561,
+                -37.341146,
+                -8.53282
+              ]
+            },
+            "sublayers": [
+              {
+                "name": "BA_UF_2024",
+                "title": "BA_UF_2024",
+                "visibility": true,
+                "geometryType": "MultiPolygon",
+                "category_sublayer": false,
+                "queryable": true,
+                "styles": {
+                  "padrão": "padrão"
+                },
+                "style": "padrão",
+                "displayField": "CD_UF",
+                "opacity": 255,
+                "bbox": {
+                  "crs": "EPSG:4326",
+                  "bounds": [
+                    -46.577285,
+                    -18.348561,
+                    -37.341146,
+                    -8.53282
+                  ]
+                },
+                "dimensions": [],
+                "attribution": {
+                  "Title": null,
+                  "OnlineResource": null
+                }
+              }
+            ],
+            "expanded": true,
+            "drawingOrder": [
+              "BA_UF_2024"
+            ],
+            "externalLayers": [],
+            "backgroundLayers": [],
+            "searchProviders": [
+              "coordinates"
+            ],
+            "editConfig": {},
+            "thumbnail": "img/mapthumbs/default.jpg",
+            "availableFormats": [
+              "image/jpeg",
+              "image/png",
+              "image/png; mode=16bit",
+              "image/png; mode=8bit",
+              "image/png; mode=1bit",
+              "application/dxf"
+            ],
+            "infoFormats": [
+              "text/plain",
+              "text/html",
+              "text/xml",
+              "application/vnd.ogc.gml",
+              "application/vnd.ogc.gml/3.1.1",
+              "application/json",
+              "application/geo+json"
+            ]
+          },
+          {
+            "id": "novo/minas",
+            "name": "novo/minas",
+            "title": "minas",
+            "description": "",
+            "wmsOnly": false,
+            "wms_name": "projects/novo/minas",
+            "url": "/ows/projects/novo/minas",
+            "attribution": {
+              "Title": null,
+              "OnlineResource": null
+            },
+            "abstract": "",
+            "keywords": "",
+            "onlineResource": "",
+            "contact": {
+              "person": null,
+              "organization": null,
+              "position": null,
+              "phone": null,
+              "email": null
+            },
+            "mapCrs": "EPSG:4674",
+            "bbox": {
+              "crs": "EPSG:4326",
+              "bounds": [
+                -73.98681,
+                -33.751178,
+                -28.847639,
+                5.26962
+              ]
+            },
+            "initialBbox": {
+              "crs": "EPSG:4326",
+              "bounds": [
+                -73.98681,
+                -33.751178,
+                -28.847639,
+                5.26962
+              ]
+            },
+            "sublayers": [
+              {
+                "name": "BR_Regioes_2024",
+                "title": "BR_Regioes_2024",
+                "visibility": true,
+                "geometryType": "MultiPolygon",
+                "category_sublayer": false,
+                "queryable": true,
+                "styles": {
+                  "padrão": "padrão"
+                },
+                "style": "padrão",
+                "displayField": "CD_REGIA",
+                "opacity": 255,
+                "bbox": {
+                  "crs": "EPSG:4326",
+                  "bounds": [
+                    -73.98681,
+                    -33.751178,
+                    -28.847639,
+                    5.26962
+                  ]
+                },
+                "dimensions": [],
+                "attribution": {
+                  "Title": null,
+                  "OnlineResource": null
+                }
+              }
+            ],
+            "expanded": true,
+            "drawingOrder": [
+              "BR_Regioes_2024"
+            ],
+            "externalLayers": [],
+            "backgroundLayers": [],
+            "searchProviders": [
+              "coordinates"
+            ],
+            "editConfig": {},
+            "thumbnail": "img/mapthumbs/default.jpg",
+            "availableFormats": [
+              "image/jpeg",
+              "image/png",
+              "image/png; mode=16bit",
+              "image/png; mode=8bit",
+              "image/png; mode=1bit",
+              "application/dxf"
+            ],
+            "infoFormats": [
+              "text/plain",
+              "text/html",
+              "text/xml",
+              "application/vnd.ogc.gml",
+              "application/vnd.ogc.gml/3.1.1",
+              "application/json",
+              "application/geo+json"
+            ]
+          },
+          {
+            "id": "mg/mg",
+            "name": "mg/mg",
+            "title": "mg",
+            "description": "",
+            "wmsOnly": false,
+            "wms_name": "projects/mg/mg",
+            "url": "/ows/projects/mg/mg",
+            "attribution": {
+              "Title": null,
+              "OnlineResource": null
+            },
+            "abstract": "",
+            "keywords": "",
+            "onlineResource": "",
+            "contact": {
+              "person": null,
+              "organization": null,
+              "position": null,
+              "phone": null,
+              "email": null
+            },
+            "mapCrs": "EPSG:3857",
+            "bbox": {
+              "crs": "EPSG:4326",
+              "bounds": [
+                -51.046645,
+                -22.921722,
+                -39.856053,
+                -14.233005
+              ]
+            },
+            "initialBbox": {
+              "crs": "EPSG:4326",
+              "bounds": [
+                -51.046645,
+                -22.921722,
+                -39.856053,
+                -14.233005
+              ]
+            },
+            "sublayers": [
+              {
+                "name": "ide_1101_mg_unidade_federacao_pol",
+                "title": "ide_1101_mg_unidade_federacao_pol",
+                "visibility": true,
+                "geometryType": "MultiPolygon",
+                "category_sublayer": false,
+                "queryable": true,
+                "styles": {
+                  "padrão": "padrão"
+                },
+                "style": "padrão",
+                "displayField": "nomuf",
+                "opacity": 255,
+                "bbox": {
+                  "crs": "EPSG:4326",
+                  "bounds": [
+                    -51.046645,
+                    -22.921722,
+                    -39.856053,
+                    -14.233005
+                  ]
+                },
+                "dimensions": [],
+                "attribution": {
+                  "Title": null,
+                  "OnlineResource": null
+                }
+              }
+            ],
+            "expanded": true,
+            "drawingOrder": [
+              "ide_1101_mg_unidade_federacao_pol"
+            ],
+            "externalLayers": [],
+            "backgroundLayers": [],
+            "searchProviders": [
+              "coordinates"
+            ],
+            "editConfig": {},
+            "thumbnail": "img/mapthumbs/default.jpg",
+            "availableFormats": [
+              "image/jpeg",
+              "image/png",
+              "image/png; mode=16bit",
+              "image/png; mode=8bit",
+              "image/png; mode=1bit",
+              "application/dxf"
+            ],
+            "infoFormats": [
+              "text/plain",
+              "text/html",
+              "text/xml",
+              "application/vnd.ogc.gml",
+              "application/vnd.ogc.gml/3.1.1",
+              "application/json",
+              "application/geo+json"
+            ]
           }
         ],
         "subdirs": [],
         "defaultTheme": "simples_teste",
         "externalLayers": [],
-        "backgroundLayers": [],
+        "backgroundLayers": [
+          {
+            "name": "mapnik",
+            "visibility": true,
+            "attribution": {
+              "Title": null,
+              "OnlineResource": null
+            },
+            "thumbnail": "img/mapthumbs/default.jpg"
+          }
+        ],
         "pluginData": {},
         "themeInfoLinks": [],
-        "defaultMapCrs": null,
+        "defaultMapCrs": "EPSG:3857",
         "defaultWMSVersion": "1.3.0",
         "defaultScales": [
           100000000,

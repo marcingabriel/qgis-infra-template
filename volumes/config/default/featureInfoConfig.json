@@ -9,6 +9,154 @@
   "resources": {
     "wms_services": [
       {
+        "name": "projects/bahia/bahia",
+        "root_layer": {
+          "name": "bahia",
+          "title": "Untitled",
+          "layers": [
+            {
+              "name": "BA_UF_2024",
+              "title": "BA_UF_2024",
+              "attributes": [
+                {
+                  "name": "CD_UF"
+                },
+                {
+                  "name": "NM_UF"
+                },
+                {
+                  "name": "SIGLA_UF"
+                },
+                {
+                  "name": "CD_REGIA"
+                },
+                {
+                  "name": "NM_REGIA"
+                },
+                {
+                  "name": "SIGLA_RG"
+                },
+                {
+                  "name": "AREA_KM2"
+                },
+                {
+                  "name": "geometry"
+                },
+                {
+                  "name": "maptip"
+                }
+              ],
+              "display_field": "CD_UF"
+            }
+          ]
+        }
+      },
+      {
+        "name": "projects/bahia2/bahia2",
+        "root_layer": {
+          "name": "bahia2",
+          "title": "Untitled",
+          "layers": [
+            {
+              "name": "BA_UF_2024",
+              "title": "BA_UF_2024",
+              "attributes": [
+                {
+                  "name": "CD_UF"
+                },
+                {
+                  "name": "NM_UF"
+                },
+                {
+                  "name": "SIGLA_UF"
+                },
+                {
+                  "name": "CD_REGIA"
+                },
+                {
+                  "name": "NM_REGIA"
+                },
+                {
+                  "name": "SIGLA_RG"
+                },
+                {
+                  "name": "AREA_KM2"
+                },
+                {
+                  "name": "geometry"
+                },
+                {
+                  "name": "maptip"
+                }
+              ],
+              "display_field": "CD_UF"
+            }
+          ]
+        }
+      },
+      {
+        "name": "projects/mg/mg",
+        "root_layer": {
+          "name": "mg",
+          "title": "Untitled",
+          "layers": [
+            {
+              "name": "ide_1101_mg_unidade_federacao_pol",
+              "title": "ide_1101_mg_unidade_federacao_pol",
+              "attributes": [
+                {
+                  "name": "nomuf"
+                },
+                {
+                  "name": "geocodigo"
+                },
+                {
+                  "name": "geometry"
+                },
+                {
+                  "name": "maptip"
+                }
+              ],
+              "display_field": "nomuf"
+            }
+          ]
+        }
+      },
+      {
+        "name": "projects/novo/minas",
+        "root_layer": {
+          "name": "minas",
+          "title": "Untitled",
+          "layers": [
+            {
+              "name": "BR_Regioes_2024",
+              "title": "BR_Regioes_2024",
+              "attributes": [
+                {
+                  "name": "CD_REGIA"
+                },
+                {
+                  "name": "NM_REGIA"
+                },
+                {
+                  "name": "SIGLA_RG"
+                },
+                {
+                  "name": "AREA_KM2"
+                },
+                {
+                  "name": "geometry"
+                },
+                {
+                  "name": "maptip"
+                }
+              ],
+              "display_field": "CD_REGIA"
+            }
+          ]
+        }
+      },
+      {
         "name": "projects/simples_teste",
         "root_layer": {
           "name": "simples_teste",
@@ -530,6 +678,31 @@
                 }
               ],
               "display_field": "NAME"
+            }
+          ]
+        }
+      },
+      {
+        "name": "projects/vicosa/vicosa_teste2",
+        "root_layer": {
+          "name": "vicosa_teste2",
+          "title": "Untitled",
+          "layers": [
+            {
+              "name": "VicosaMG_LimiteMunicipal",
+              "title": "VicosaMG_LimiteMunicipal",
+              "attributes": [
+                {
+                  "name": "Id"
+                },
+                {
+                  "name": "geometry"
+                },
+                {
+                  "name": "maptip"
+                }
+              ],
+              "display_field": "Id"
             }
           ]
         }

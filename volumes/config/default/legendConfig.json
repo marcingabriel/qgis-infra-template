@@ -8,12 +8,67 @@
   "resources": {
     "wms_services": [
       {
+        "name": "projects/bahia/bahia",
+        "root_layer": {
+          "name": "bahia",
+          "layers": [
+            {
+              "name": "BA_UF_2024"
+            }
+          ]
+        }
+      },
+      {
+        "name": "projects/bahia2/bahia2",
+        "root_layer": {
+          "name": "bahia2",
+          "layers": [
+            {
+              "name": "BA_UF_2024"
+            }
+          ]
+        }
+      },
+      {
+        "name": "projects/mg/mg",
+        "root_layer": {
+          "name": "mg",
+          "layers": [
+            {
+              "name": "ide_1101_mg_unidade_federacao_pol"
+            }
+          ]
+        }
+      },
+      {
+        "name": "projects/novo/minas",
+        "root_layer": {
+          "name": "minas",
+          "layers": [
+            {
+              "name": "BR_Regioes_2024"
+            }
+          ]
+        }
+      },
+      {
         "name": "projects/simples_teste",
         "root_layer": {
           "name": "simples_teste",
           "layers": [
             {
               "name": "ne_110m_admin_0_countries"
+            }
+          ]
+        }
+      },
+      {
+        "name": "projects/vicosa/vicosa_teste2",
+        "root_layer": {
+          "name": "vicosa_teste2",
+          "layers": [
+            {
+              "name": "VicosaMG_LimiteMunicipal"
             }
           ]
         }

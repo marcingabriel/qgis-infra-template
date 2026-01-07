@@ -16,6 +16,102 @@
       "permissions": {
         "wms_services": [
           {
+            "name": "projects/bahia/bahia",
+            "layers": [
+              {
+                "name": "bahia",
+                "queryable": true,
+                "info_template": true
+              },
+              {
+                "name": "BA_UF_2024",
+                "queryable": true,
+                "info_template": true,
+                "attributes": [
+                  "CD_UF",
+                  "NM_UF",
+                  "SIGLA_UF",
+                  "CD_REGIA",
+                  "NM_REGIA",
+                  "SIGLA_RG",
+                  "AREA_KM2",
+                  "geometry",
+                  "maptip"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "projects/bahia2/bahia2",
+            "layers": [
+              {
+                "name": "bahia2",
+                "queryable": true,
+                "info_template": true
+              },
+              {
+                "name": "BA_UF_2024",
+                "queryable": true,
+                "info_template": true,
+                "attributes": [
+                  "CD_UF",
+                  "NM_UF",
+                  "SIGLA_UF",
+                  "CD_REGIA",
+                  "NM_REGIA",
+                  "SIGLA_RG",
+                  "AREA_KM2",
+                  "geometry",
+                  "maptip"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "projects/mg/mg",
+            "layers": [
+              {
+                "name": "mg",
+                "queryable": true,
+                "info_template": true
+              },
+              {
+                "name": "ide_1101_mg_unidade_federacao_pol",
+                "queryable": true,
+                "info_template": true,
+                "attributes": [
+                  "nomuf",
+                  "geocodigo",
+                  "geometry",
+                  "maptip"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "projects/novo/minas",
+            "layers": [
+              {
+                "name": "minas",
+                "queryable": true,
+                "info_template": true
+              },
+              {
+                "name": "BR_Regioes_2024",
+                "queryable": true,
+                "info_template": true,
+                "attributes": [
+                  "CD_REGIA",
+                  "NM_REGIA",
+                  "SIGLA_RG",
+                  "AREA_KM2",
+                  "geometry",
+                  "maptip"
+                ]
+              }
+            ]
+          },
+          {
             "name": "projects/simples_teste",
             "layers": [
               {
@@ -201,10 +297,32 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "projects/vicosa/vicosa_teste2",
+            "layers": [
+              {
+                "name": "vicosa_teste2",
+                "queryable": true,
+                "info_template": true
+              },
+              {
+                "name": "VicosaMG_LimiteMunicipal",
+                "queryable": true,
+                "info_template": true,
+                "attributes": [
+                  "Id",
+                  "geometry",
+                  "maptip"
+                ]
+              }
+            ]
           }
         ],
         "wfs_services": [],
-        "background_layers": [],
+        "background_layers": [
+          "mapnik"
+        ],
         "data_datasets": [],
         "viewer_tasks": [],
         "theme_info_links": [],
