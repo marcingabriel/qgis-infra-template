@@ -81,31 +81,9 @@ services:
     container_name: qgis_automator
     restart: unless-stopped
     volumes:
-      - qgis_data:/srv  # O mesmo volume onde o FileBrowser escreve
-    command: >
-      sh -c "
-      apk add --no-cache inotify-tools unzip bash &&
-      echo '--- QGIS Automator Iniciado: Monitorando .zip em /srv/projects ---' &&
-      inotifywait -m -r -e close_write -e moved_to --format '%w%f' /srv/projects | while read file; do
-        if [[ \"$$file\" == *.zip ]]; then
-          echo \"Arquivo ZIP detectado: $$file\"
-          DIR=$$(dirname \"$$file\")
-          
-          # 1. Descompacta na mesma pasta onde o zip caiu
-          unzip -o \"$$file\" -d \"$$DIR\"
-          
-          if [ $$? -eq 0 ]; then
-            echo \"Descompactação com sucesso. Removendo ZIP original...\"
-            rm \"$$file\"
-            
-            # 2. Aplica permissões recursivamente para garantir que o QGIS Server leia
-            chmod -R 777 \"$$DIR\"
-            echo \"Permissões aplicadas e limpeza concluída.\"
-          else
-            echo \"ERRO ao descompactar $$file. O arquivo pode estar corrompido.\"
-          fi
-        fi
-      done"
+      - qgis_data:/srv          # Volume dos dados
+      - ./automator.sh:/automator.sh # Monta o script dentro do container
+    command: /bin/sh -c "apk add --no-cache bash && /bin/bash /automator.sh"
     networks:
       - qwc_internal_net
   # ----------------------------------------------------------------

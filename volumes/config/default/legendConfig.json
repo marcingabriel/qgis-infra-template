@@ -72,6 +72,17 @@
             }
           ]
         }
+      },
+      {
+        "name": "projects/vicoza/vicoza",
+        "root_layer": {
+          "name": "vicoza",
+          "layers": [
+            {
+              "name": "VicosaMG_LimiteMunicipal"
+            }
+          ]
+        }
       }
     ]
   }

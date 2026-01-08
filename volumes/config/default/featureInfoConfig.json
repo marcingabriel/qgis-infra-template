@@ -706,6 +706,31 @@
             }
           ]
         }
+      },
+      {
+        "name": "projects/vicoza/vicoza",
+        "root_layer": {
+          "name": "vicoza",
+          "title": "Untitled",
+          "layers": [
+            {
+              "name": "VicosaMG_LimiteMunicipal",
+              "title": "VicosaMG_LimiteMunicipal",
+              "attributes": [
+                {
+                  "name": "Id"
+                },
+                {
+                  "name": "geometry"
+                },
+                {
+                  "name": "maptip"
+                }
+              ],
+              "display_field": "Id"
+            }
+          ]
+        }
       }
     ]
   }

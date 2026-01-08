@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WMS_Capabilities xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.opengis.net/wms" xmlns:qgs="http://www.qgis.org/wms" xsi:schemaLocation="http://www.opengis.net/wms http://schemas.opengis.net/wms/1.3.0/capabilities_1_3_0.xsd http://www.opengis.net/sld http://schemas.opengis.net/sld/1.1.0/sld_capabilities.xsd http://www.qgis.org/wms http://qwc-qgis-server/ows/projects/vicosa/vicosa_teste2?SERVICE=WMS&amp;REQUEST=GetSchemaExtension" xmlns:sld="http://www.opengis.net/sld" version="1.3.0">
+<WMS_Capabilities xmlns:qgs="http://www.qgis.org/wms" xmlns="http://www.opengis.net/wms" xmlns:sld="http://www.opengis.net/sld" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.3.0" xsi:schemaLocation="http://www.opengis.net/wms http://schemas.opengis.net/wms/1.3.0/capabilities_1_3_0.xsd http://www.opengis.net/sld http://schemas.opengis.net/sld/1.1.0/sld_capabilities.xsd http://www.qgis.org/wms http://qwc-qgis-server/ows/projects/vicosa/vicosa_teste2?SERVICE=WMS&amp;REQUEST=GetSchemaExtension">
  <Service>
   <Name>WMS</Name>
   <Title>Untitled</Title>
   <KeywordList>
    <Keyword vocabulary="ISO">infoMapAccessService</Keyword>
   </KeywordList>
-  <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/vicosa/vicosa_teste2"/>
+  <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/vicosa/vicosa_teste2" xlink:type="simple"/>
   <Fees>conditions unknown</Fees>
   <AccessConstraints>None</AccessConstraints>
  </Service>
@@ -17,7 +17,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/vicosa/vicosa_teste2?"/>
+       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/vicosa/vicosa_teste2?" xlink:type="simple"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -32,7 +32,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/vicosa/vicosa_teste2?"/>
+       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/vicosa/vicosa_teste2?" xlink:type="simple"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -48,7 +48,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/vicosa/vicosa_teste2?"/>
+       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/vicosa/vicosa_teste2?" xlink:type="simple"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -60,7 +60,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/vicosa/vicosa_teste2?"/>
+       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/vicosa/vicosa_teste2?" xlink:type="simple"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -70,7 +70,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/vicosa/vicosa_teste2?"/>
+       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/vicosa/vicosa_teste2?" xlink:type="simple"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -80,7 +80,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/vicosa/vicosa_teste2?"/>
+       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/vicosa/vicosa_teste2?" xlink:type="simple"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -92,7 +92,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/vicosa/vicosa_teste2?"/>
+       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/vicosa/vicosa_teste2?" xlink:type="simple"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -101,7 +101,7 @@
   <Exception>
    <Format>XML</Format>
   </Exception>
-  <sld:UserDefinedSymbolization InlineFeature="0" RemoteWFS="0" SupportSLD="1" UserStyle="1" UserLayer="0" RemoteWCS="0"/>
+  <sld:UserDefinedSymbolization InlineFeature="0" UserStyle="1" SupportSLD="1" RemoteWCS="0" RemoteWFS="0" UserLayer="0"/>
   <Layer queryable="1">
    <Title>Untitled</Title>
    <KeywordList>
@@ -117,11 +117,11 @@
     <southBoundLatitude>-20.842252</southBoundLatitude>
     <northBoundLatitude>-20.65425</northBoundLatitude>
    </EX_GeographicBoundingBox>
-   <BoundingBox minx="707690.785" CRS="EPSG:31983" miny="7694023.2" maxx="733875.528" maxy="7714500.034"/>
-   <BoundingBox minx="-4787453.301" CRS="EPSG:3857" miny="-2373078.624" maxx="-4759185.393" maxy="-2350699.089"/>
-   <BoundingBox minx="-20.842252" CRS="EPSG:4326" miny="-43.006425" maxx="-20.65425" maxy="-42.752489"/>
+   <BoundingBox maxx="733875.528" maxy="7714500.034" miny="7694023.2" minx="707690.785" CRS="EPSG:31983"/>
+   <BoundingBox maxx="-4759185.393" maxy="-2350699.089" miny="-2373078.624" minx="-4787453.301" CRS="EPSG:3857"/>
+   <BoundingBox maxx="-20.65425" maxy="-42.752489" miny="-43.006425" minx="-20.842252" CRS="EPSG:4326"/>
    <TreeName></TreeName>
-   <Layer displayField="Id" geometryType="MultiPolygon" opacity="1" visibilityChecked="1" expanded="1" visible="1" queryable="1">
+   <Layer visibilityChecked="1" geometryType="MultiPolygon" displayField="Id" visible="1" expanded="1" queryable="1" opacity="1">
     <Name>VicosaMG_LimiteMunicipal</Name>
     <Title>VicosaMG_LimiteMunicipal</Title>
     <CRS>CRS:84</CRS>
@@ -134,20 +134,20 @@
      <southBoundLatitude>-20.842252</southBoundLatitude>
      <northBoundLatitude>-20.65425</northBoundLatitude>
     </EX_GeographicBoundingBox>
-    <BoundingBox minx="707690.785" CRS="EPSG:31983" miny="7694023.2" maxx="733875.528" maxy="7714500.034"/>
-    <BoundingBox minx="-4787453.301" CRS="EPSG:3857" miny="-2373078.624" maxx="-4759185.393" maxy="-2350699.089"/>
-    <BoundingBox minx="-20.842252" CRS="EPSG:4326" miny="-43.006425" maxx="-20.65425" maxy="-42.752489"/>
+    <BoundingBox maxx="733875.528" maxy="7714500.034" miny="7694023.2" minx="707690.785" CRS="EPSG:31983"/>
+    <BoundingBox maxx="-4759185.393" maxy="-2350699.089" miny="-2373078.624" minx="-4787453.301" CRS="EPSG:3857"/>
+    <BoundingBox maxx="-20.65425" maxy="-42.752489" miny="-43.006425" minx="-20.842252" CRS="EPSG:4326"/>
     <Style>
      <Name>padrão</Name>
      <Title>padrão</Title>
      <LegendURL>
       <Format>image/png</Format>
-      <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/vicosa/vicosa_teste2?SERVICE=WMS&amp;VERSION=1.3.0&amp;REQUEST=GetLegendGraphic&amp;LAYER=VicosaMG_LimiteMunicipal&amp;FORMAT=image/png&amp;STYLE=padrão&amp;SLD_VERSION=1.1.0"/>
+      <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/vicosa/vicosa_teste2?SERVICE=WMS&amp;VERSION=1.3.0&amp;REQUEST=GetLegendGraphic&amp;LAYER=VicosaMG_LimiteMunicipal&amp;FORMAT=image/png&amp;STYLE=padrão&amp;SLD_VERSION=1.1.0" xlink:type="simple"/>
      </LegendURL>
     </Style>
     <TreeName>VicosaMG_LimiteMunicipal</TreeName>
     <Attributes>
-     <Attribute length="6" editType="" precision="0" typeName="Integer" comment="" name="Id" type="int"/>
+     <Attribute name="Id" typeName="Integer" precision="0" comment="" length="6" type="int" editType=""/>
     </Attributes>
    </Layer>
   </Layer>

@@ -338,6 +338,31 @@
           ]
         },
         "print_templates": []
+      },
+      {
+        "name": "projects/vicoza/vicoza",
+        "online_resources": {
+          "feature_info": "/api/v1/featureinfo/projects/vicoza/vicoza",
+          "legend": "/api/v1/legend/projects/vicoza/vicoza",
+          "service": "/ows/projects/vicoza/vicoza"
+        },
+        "root_layer": {
+          "name": "vicoza",
+          "title": "Untitled",
+          "layers": [
+            {
+              "name": "VicosaMG_LimiteMunicipal",
+              "title": "VicosaMG_LimiteMunicipal",
+              "attributes": [
+                "Id",
+                "geometry",
+                "maptip"
+              ],
+              "queryable": true
+            }
+          ]
+        },
+        "print_templates": []
       }
     ],
     "wfs_services": []

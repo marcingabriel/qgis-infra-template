@@ -317,6 +317,26 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "projects/vicoza/vicoza",
+            "layers": [
+              {
+                "name": "vicoza",
+                "queryable": true,
+                "info_template": true
+              },
+              {
+                "name": "VicosaMG_LimiteMunicipal",
+                "queryable": true,
+                "info_template": true,
+                "attributes": [
+                  "Id",
+                  "geometry",
+                  "maptip"
+                ]
+              }
+            ]
           }
         ],
         "wfs_services": [],

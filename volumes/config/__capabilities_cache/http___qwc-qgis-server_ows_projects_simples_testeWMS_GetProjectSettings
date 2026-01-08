@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WMS_Capabilities xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.opengis.net/wms" xmlns:qgs="http://www.qgis.org/wms" xsi:schemaLocation="http://www.opengis.net/wms http://schemas.opengis.net/wms/1.3.0/capabilities_1_3_0.xsd http://www.opengis.net/sld http://schemas.opengis.net/sld/1.1.0/sld_capabilities.xsd http://www.qgis.org/wms http://qwc-qgis-server/ows/projects/simples_teste?SERVICE=WMS&amp;REQUEST=GetSchemaExtension" xmlns:sld="http://www.opengis.net/sld" version="1.3.0">
+<WMS_Capabilities xmlns:qgs="http://www.qgis.org/wms" xmlns="http://www.opengis.net/wms" xmlns:sld="http://www.opengis.net/sld" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.3.0" xsi:schemaLocation="http://www.opengis.net/wms http://schemas.opengis.net/wms/1.3.0/capabilities_1_3_0.xsd http://www.opengis.net/sld http://schemas.opengis.net/sld/1.1.0/sld_capabilities.xsd http://www.qgis.org/wms http://qwc-qgis-server/ows/projects/simples_teste?SERVICE=WMS&amp;REQUEST=GetSchemaExtension">
  <Service>
   <Name>WMS</Name>
   <Title>Untitled</Title>
   <KeywordList>
    <Keyword vocabulary="ISO">infoMapAccessService</Keyword>
   </KeywordList>
-  <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/simples_teste"/>
+  <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/simples_teste" xlink:type="simple"/>
   <Fees>None</Fees>
   <AccessConstraints>None</AccessConstraints>
  </Service>
@@ -17,7 +17,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/simples_teste?"/>
+       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/simples_teste?" xlink:type="simple"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -32,7 +32,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/simples_teste?"/>
+       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/simples_teste?" xlink:type="simple"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -48,7 +48,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/simples_teste?"/>
+       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/simples_teste?" xlink:type="simple"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -60,7 +60,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/simples_teste?"/>
+       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/simples_teste?" xlink:type="simple"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -70,7 +70,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/simples_teste?"/>
+       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/simples_teste?" xlink:type="simple"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -80,7 +80,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/simples_teste?"/>
+       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/simples_teste?" xlink:type="simple"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -92,7 +92,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/simples_teste?"/>
+       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/simples_teste?" xlink:type="simple"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -101,7 +101,7 @@
   <Exception>
    <Format>XML</Format>
   </Exception>
-  <sld:UserDefinedSymbolization InlineFeature="0" RemoteWFS="0" SupportSLD="1" UserStyle="1" UserLayer="0" RemoteWCS="0"/>
+  <sld:UserDefinedSymbolization InlineFeature="0" UserStyle="1" SupportSLD="1" RemoteWCS="0" RemoteWFS="0" UserLayer="0"/>
   <Layer queryable="1">
    <Title>Untitled</Title>
    <KeywordList>
@@ -116,10 +116,10 @@
     <southBoundLatitude>-90</southBoundLatitude>
     <northBoundLatitude>83.645131</northBoundLatitude>
    </EX_GeographicBoundingBox>
-   <BoundingBox minx="-20037508.343" CRS="EPSG:3857" miny="-44927335.428" maxx="20037508.343" maxy="18440002.896"/>
-   <BoundingBox minx="-90" CRS="EPSG:4326" miny="-180" maxx="83.645131" maxy="180.000001"/>
+   <BoundingBox maxx="20037508.343" maxy="18440002.896" miny="-44927335.428" minx="-20037508.343" CRS="EPSG:3857"/>
+   <BoundingBox maxx="83.645131" maxy="180.000001" miny="-180" minx="-90" CRS="EPSG:4326"/>
    <TreeName></TreeName>
-   <Layer displayField="NAME" geometryType="MultiPolygon" opacity="1" visibilityChecked="1" expanded="1" visible="1" queryable="1">
+   <Layer visibilityChecked="1" geometryType="MultiPolygon" displayField="NAME" visible="1" expanded="1" queryable="1" opacity="1">
     <Name>ne_110m_admin_0_countries</Name>
     <Title>ne_110m_admin_0_countries</Title>
     <CRS>CRS:84</CRS>
@@ -131,186 +131,186 @@
      <southBoundLatitude>-90</southBoundLatitude>
      <northBoundLatitude>83.645131</northBoundLatitude>
     </EX_GeographicBoundingBox>
-    <BoundingBox minx="-20037508.343" CRS="EPSG:3857" miny="-44927335.428" maxx="20037508.343" maxy="18440002.896"/>
-    <BoundingBox minx="-90" CRS="EPSG:4326" miny="-180" maxx="83.645131" maxy="180.000001"/>
+    <BoundingBox maxx="20037508.343" maxy="18440002.896" miny="-44927335.428" minx="-20037508.343" CRS="EPSG:3857"/>
+    <BoundingBox maxx="83.645131" maxy="180.000001" miny="-180" minx="-90" CRS="EPSG:4326"/>
     <Style>
      <Name>padrão</Name>
      <Title>padrão</Title>
      <LegendURL>
       <Format>image/png</Format>
-      <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/simples_teste?SERVICE=WMS&amp;VERSION=1.3.0&amp;REQUEST=GetLegendGraphic&amp;LAYER=ne_110m_admin_0_countries&amp;FORMAT=image/png&amp;STYLE=padrão&amp;SLD_VERSION=1.1.0"/>
+      <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/simples_teste?SERVICE=WMS&amp;VERSION=1.3.0&amp;REQUEST=GetLegendGraphic&amp;LAYER=ne_110m_admin_0_countries&amp;FORMAT=image/png&amp;STYLE=padrão&amp;SLD_VERSION=1.1.0" xlink:type="simple"/>
      </LegendURL>
     </Style>
     <TreeName>ne_110m_admin_0_countries</TreeName>
     <Attributes>
-     <Attribute length="15" editType="" precision="0" typeName="String" comment="" name="featurecla" type="QString"/>
-     <Attribute length="1" editType="" precision="0" typeName="Integer" comment="" name="scalerank" type="int"/>
-     <Attribute length="1" editType="" precision="0" typeName="Integer" comment="" name="LABELRANK" type="int"/>
-     <Attribute length="32" editType="" precision="0" typeName="String" comment="" name="SOVEREIGNT" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="SOV_A3" type="QString"/>
-     <Attribute length="1" editType="" precision="0" typeName="Integer" comment="" name="ADM0_DIF" type="int"/>
-     <Attribute length="1" editType="" precision="0" typeName="Integer" comment="" name="LEVEL" type="int"/>
-     <Attribute length="17" editType="" precision="0" typeName="String" comment="" name="TYPE" type="QString"/>
-     <Attribute length="1" editType="" precision="0" typeName="String" comment="" name="TLC" type="QString"/>
-     <Attribute length="35" editType="" precision="0" typeName="String" comment="" name="ADMIN" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3" type="QString"/>
-     <Attribute length="1" editType="" precision="0" typeName="Integer" comment="" name="GEOU_DIF" type="int"/>
-     <Attribute length="35" editType="" precision="0" typeName="String" comment="" name="GEOUNIT" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="GU_A3" type="QString"/>
-     <Attribute length="1" editType="" precision="0" typeName="Integer" comment="" name="SU_DIF" type="int"/>
-     <Attribute length="35" editType="" precision="0" typeName="String" comment="" name="SUBUNIT" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="SU_A3" type="QString"/>
-     <Attribute length="1" editType="" precision="0" typeName="Integer" comment="" name="BRK_DIFF" type="int"/>
-     <Attribute length="24" editType="" precision="0" typeName="String" comment="" name="NAME" type="QString"/>
-     <Attribute length="35" editType="" precision="0" typeName="String" comment="" name="NAME_LONG" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="BRK_A3" type="QString"/>
-     <Attribute length="32" editType="" precision="0" typeName="String" comment="" name="BRK_NAME" type="QString"/>
-     <Attribute length="1" editType="" precision="0" typeName="String" comment="" name="BRK_GROUP" type="QString"/>
-     <Attribute length="10" editType="" precision="0" typeName="String" comment="" name="ABBREV" type="QString"/>
-     <Attribute length="4" editType="" precision="0" typeName="String" comment="" name="POSTAL" type="QString"/>
-     <Attribute length="52" editType="" precision="0" typeName="String" comment="" name="FORMAL_EN" type="QString"/>
-     <Attribute length="35" editType="" precision="0" typeName="String" comment="" name="FORMAL_FR" type="QString"/>
-     <Attribute length="33" editType="" precision="0" typeName="String" comment="" name="NAME_CIAWF" type="QString"/>
-     <Attribute length="11" editType="" precision="0" typeName="String" comment="" name="NOTE_ADM0" type="QString"/>
-     <Attribute length="42" editType="" precision="0" typeName="String" comment="" name="NOTE_BRK" type="QString"/>
-     <Attribute length="35" editType="" precision="0" typeName="String" comment="" name="NAME_SORT" type="QString"/>
-     <Attribute length="14" editType="" precision="0" typeName="String" comment="" name="NAME_ALT" type="QString"/>
-     <Attribute length="1" editType="" precision="0" typeName="Integer" comment="" name="MAPCOLOR7" type="int"/>
-     <Attribute length="1" editType="" precision="0" typeName="Integer" comment="" name="MAPCOLOR8" type="int"/>
-     <Attribute length="1" editType="" precision="0" typeName="Integer" comment="" name="MAPCOLOR9" type="int"/>
-     <Attribute length="3" editType="" precision="0" typeName="Integer" comment="" name="MAPCOLOR13" type="int"/>
-     <Attribute length="11" editType="" precision="1" typeName="Real" comment="" name="POP_EST" type="double"/>
-     <Attribute length="2" editType="" precision="0" typeName="Integer" comment="" name="POP_RANK" type="int"/>
-     <Attribute length="4" editType="" precision="0" typeName="Integer" comment="" name="POP_YEAR" type="int"/>
-     <Attribute length="8" editType="" precision="0" typeName="Integer" comment="" name="GDP_MD" type="int"/>
-     <Attribute length="4" editType="" precision="0" typeName="Integer" comment="" name="GDP_YEAR" type="int"/>
-     <Attribute length="26" editType="" precision="0" typeName="String" comment="" name="ECONOMY" type="QString"/>
-     <Attribute length="23" editType="" precision="0" typeName="String" comment="" name="INCOME_GRP" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="FIPS_10" type="QString"/>
-     <Attribute length="5" editType="" precision="0" typeName="String" comment="" name="ISO_A2" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ISO_A2_EH" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ISO_A3" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ISO_A3_EH" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ISO_N3" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ISO_N3_EH" type="QString"/>
-     <Attribute length="4" editType="" precision="0" typeName="String" comment="" name="UN_A3" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="WB_A2" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="WB_A3" type="QString"/>
-     <Attribute length="8" editType="" precision="0" typeName="Integer" comment="" name="WOE_ID" type="int"/>
-     <Attribute length="8" editType="" precision="0" typeName="Integer" comment="" name="WOE_ID_EH" type="int"/>
-     <Attribute length="167" editType="" precision="0" typeName="String" comment="" name="WOE_NOTE" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_ISO" type="QString"/>
-     <Attribute length="1" editType="" precision="0" typeName="String" comment="" name="ADM0_DIFF" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_TLC" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_US" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_FR" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_RU" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_ES" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_CN" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_TW" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_IN" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_NP" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_PK" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_DE" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_GB" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_BR" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_IL" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_PS" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_SA" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_EG" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_MA" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_PT" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_AR" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_JP" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_KO" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_VN" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_TR" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_ID" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_PL" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_GR" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_IT" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_NL" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_SE" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_BD" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="String" comment="" name="ADM0_A3_UA" type="QString"/>
-     <Attribute length="3" editType="" precision="0" typeName="Integer" comment="" name="ADM0_A3_UN" type="int"/>
-     <Attribute length="3" editType="" precision="0" typeName="Integer" comment="" name="ADM0_A3_WB" type="int"/>
-     <Attribute length="23" editType="" precision="0" typeName="String" comment="" name="CONTINENT" type="QString"/>
-     <Attribute length="10" editType="" precision="0" typeName="String" comment="" name="REGION_UN" type="QString"/>
-     <Attribute length="25" editType="" precision="0" typeName="String" comment="" name="SUBREGION" type="QString"/>
-     <Attribute length="26" editType="" precision="0" typeName="String" comment="" name="REGION_WB" type="QString"/>
-     <Attribute length="2" editType="" precision="0" typeName="Integer" comment="" name="NAME_LEN" type="int"/>
-     <Attribute length="2" editType="" precision="0" typeName="Integer" comment="" name="LONG_LEN" type="int"/>
-     <Attribute length="2" editType="" precision="0" typeName="Integer" comment="" name="ABBREV_LEN" type="int"/>
-     <Attribute length="3" editType="" precision="0" typeName="Integer" comment="" name="TINY" type="int"/>
-     <Attribute length="3" editType="" precision="0" typeName="Integer" comment="" name="HOMEPART" type="int"/>
-     <Attribute length="2" editType="" precision="1" typeName="Real" comment="" name="MIN_ZOOM" type="double"/>
-     <Attribute length="2" editType="" precision="1" typeName="Real" comment="" name="MIN_LABEL" type="double"/>
-     <Attribute length="3" editType="" precision="1" typeName="Real" comment="" name="MAX_LABEL" type="double"/>
-     <Attribute length="10" editType="" precision="6" typeName="Real" comment="" name="LABEL_X" type="double"/>
-     <Attribute length="9" editType="" precision="6" typeName="Real" comment="" name="LABEL_Y" type="double"/>
-     <Attribute length="10" editType="" precision="0" typeName="Integer64" comment="" name="NE_ID" type="qlonglong"/>
-     <Attribute length="7" editType="" precision="0" typeName="String" comment="" name="WIKIDATAID" type="QString"/>
-     <Attribute length="57" editType="" precision="0" typeName="String" comment="" name="NAME_AR" type="QString"/>
-     <Attribute length="105" editType="" precision="0" typeName="String" comment="" name="NAME_BN" type="QString"/>
-     <Attribute length="40" editType="" precision="0" typeName="String" comment="" name="NAME_DE" type="QString"/>
-     <Attribute length="35" editType="" precision="0" typeName="String" comment="" name="NAME_EN" type="QString"/>
-     <Attribute length="41" editType="" precision="0" typeName="String" comment="" name="NAME_ES" type="QString"/>
-     <Attribute length="62" editType="" precision="0" typeName="String" comment="" name="NAME_FA" type="QString"/>
-     <Attribute length="44" editType="" precision="0" typeName="String" comment="" name="NAME_FR" type="QString"/>
-     <Attribute length="72" editType="" precision="0" typeName="String" comment="" name="NAME_EL" type="QString"/>
-     <Attribute length="68" editType="" precision="0" typeName="String" comment="" name="NAME_HE" type="QString"/>
-     <Attribute length="97" editType="" precision="0" typeName="String" comment="" name="NAME_HI" type="QString"/>
-     <Attribute length="40" editType="" precision="0" typeName="String" comment="" name="NAME_HU" type="QString"/>
-     <Attribute length="39" editType="" precision="0" typeName="String" comment="" name="NAME_ID" type="QString"/>
-     <Attribute length="36" editType="" precision="0" typeName="String" comment="" name="NAME_IT" type="QString"/>
-     <Attribute length="36" editType="" precision="0" typeName="String" comment="" name="NAME_JA" type="QString"/>
-     <Attribute length="33" editType="" precision="0" typeName="String" comment="" name="NAME_KO" type="QString"/>
-     <Attribute length="29" editType="" precision="0" typeName="String" comment="" name="NAME_NL" type="QString"/>
-     <Attribute length="47" editType="" precision="0" typeName="String" comment="" name="NAME_PL" type="QString"/>
-     <Attribute length="39" editType="" precision="0" typeName="String" comment="" name="NAME_PT" type="QString"/>
-     <Attribute length="86" editType="" precision="0" typeName="String" comment="" name="NAME_RU" type="QString"/>
-     <Attribute length="28" editType="" precision="0" typeName="String" comment="" name="NAME_SV" type="QString"/>
-     <Attribute length="41" editType="" precision="0" typeName="String" comment="" name="NAME_TR" type="QString"/>
-     <Attribute length="82" editType="" precision="0" typeName="String" comment="" name="NAME_UK" type="QString"/>
-     <Attribute length="66" editType="" precision="0" typeName="String" comment="" name="NAME_UR" type="QString"/>
-     <Attribute length="56" editType="" precision="0" typeName="String" comment="" name="NAME_VI" type="QString"/>
-     <Attribute length="33" editType="" precision="0" typeName="String" comment="" name="NAME_ZH" type="QString"/>
-     <Attribute length="33" editType="" precision="0" typeName="String" comment="" name="NAME_ZHT" type="QString"/>
-     <Attribute length="24" editType="" precision="0" typeName="String" comment="" name="FCLASS_ISO" type="QString"/>
-     <Attribute length="1" editType="" precision="0" typeName="String" comment="" name="TLC_DIFF" type="QString"/>
-     <Attribute length="18" editType="" precision="0" typeName="String" comment="" name="FCLASS_TLC" type="QString"/>
-     <Attribute length="30" editType="" precision="0" typeName="String" comment="" name="FCLASS_US" type="QString"/>
-     <Attribute length="15" editType="" precision="0" typeName="String" comment="" name="FCLASS_FR" type="QString"/>
-     <Attribute length="14" editType="" precision="0" typeName="String" comment="" name="FCLASS_RU" type="QString"/>
-     <Attribute length="12" editType="" precision="0" typeName="String" comment="" name="FCLASS_ES" type="QString"/>
-     <Attribute length="24" editType="" precision="0" typeName="String" comment="" name="FCLASS_CN" type="QString"/>
-     <Attribute length="15" editType="" precision="0" typeName="String" comment="" name="FCLASS_TW" type="QString"/>
-     <Attribute length="14" editType="" precision="0" typeName="String" comment="" name="FCLASS_IN" type="QString"/>
-     <Attribute length="24" editType="" precision="0" typeName="String" comment="" name="FCLASS_NP" type="QString"/>
-     <Attribute length="15" editType="" precision="0" typeName="String" comment="" name="FCLASS_PK" type="QString"/>
-     <Attribute length="15" editType="" precision="0" typeName="String" comment="" name="FCLASS_DE" type="QString"/>
-     <Attribute length="15" editType="" precision="0" typeName="String" comment="" name="FCLASS_GB" type="QString"/>
-     <Attribute length="12" editType="" precision="0" typeName="String" comment="" name="FCLASS_BR" type="QString"/>
-     <Attribute length="15" editType="" precision="0" typeName="String" comment="" name="FCLASS_IL" type="QString"/>
-     <Attribute length="15" editType="" precision="0" typeName="String" comment="" name="FCLASS_PS" type="QString"/>
-     <Attribute length="15" editType="" precision="0" typeName="String" comment="" name="FCLASS_SA" type="QString"/>
-     <Attribute length="24" editType="" precision="0" typeName="String" comment="" name="FCLASS_EG" type="QString"/>
-     <Attribute length="24" editType="" precision="0" typeName="String" comment="" name="FCLASS_MA" type="QString"/>
-     <Attribute length="15" editType="" precision="0" typeName="String" comment="" name="FCLASS_PT" type="QString"/>
-     <Attribute length="12" editType="" precision="0" typeName="String" comment="" name="FCLASS_AR" type="QString"/>
-     <Attribute length="15" editType="" precision="0" typeName="String" comment="" name="FCLASS_JP" type="QString"/>
-     <Attribute length="15" editType="" precision="0" typeName="String" comment="" name="FCLASS_KO" type="QString"/>
-     <Attribute length="12" editType="" precision="0" typeName="String" comment="" name="FCLASS_VN" type="QString"/>
-     <Attribute length="15" editType="" precision="0" typeName="String" comment="" name="FCLASS_TR" type="QString"/>
-     <Attribute length="24" editType="" precision="0" typeName="String" comment="" name="FCLASS_ID" type="QString"/>
-     <Attribute length="15" editType="" precision="0" typeName="String" comment="" name="FCLASS_PL" type="QString"/>
-     <Attribute length="12" editType="" precision="0" typeName="String" comment="" name="FCLASS_GR" type="QString"/>
-     <Attribute length="15" editType="" precision="0" typeName="String" comment="" name="FCLASS_IT" type="QString"/>
-     <Attribute length="15" editType="" precision="0" typeName="String" comment="" name="FCLASS_NL" type="QString"/>
-     <Attribute length="15" editType="" precision="0" typeName="String" comment="" name="FCLASS_SE" type="QString"/>
-     <Attribute length="24" editType="" precision="0" typeName="String" comment="" name="FCLASS_BD" type="QString"/>
-     <Attribute length="12" editType="" precision="0" typeName="String" comment="" name="FCLASS_UA" type="QString"/>
+     <Attribute name="featurecla" typeName="String" precision="0" comment="" length="15" type="QString" editType=""/>
+     <Attribute name="scalerank" typeName="Integer" precision="0" comment="" length="1" type="int" editType=""/>
+     <Attribute name="LABELRANK" typeName="Integer" precision="0" comment="" length="1" type="int" editType=""/>
+     <Attribute name="SOVEREIGNT" typeName="String" precision="0" comment="" length="32" type="QString" editType=""/>
+     <Attribute name="SOV_A3" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_DIF" typeName="Integer" precision="0" comment="" length="1" type="int" editType=""/>
+     <Attribute name="LEVEL" typeName="Integer" precision="0" comment="" length="1" type="int" editType=""/>
+     <Attribute name="TYPE" typeName="String" precision="0" comment="" length="17" type="QString" editType=""/>
+     <Attribute name="TLC" typeName="String" precision="0" comment="" length="1" type="QString" editType=""/>
+     <Attribute name="ADMIN" typeName="String" precision="0" comment="" length="35" type="QString" editType=""/>
+     <Attribute name="ADM0_A3" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="GEOU_DIF" typeName="Integer" precision="0" comment="" length="1" type="int" editType=""/>
+     <Attribute name="GEOUNIT" typeName="String" precision="0" comment="" length="35" type="QString" editType=""/>
+     <Attribute name="GU_A3" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="SU_DIF" typeName="Integer" precision="0" comment="" length="1" type="int" editType=""/>
+     <Attribute name="SUBUNIT" typeName="String" precision="0" comment="" length="35" type="QString" editType=""/>
+     <Attribute name="SU_A3" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="BRK_DIFF" typeName="Integer" precision="0" comment="" length="1" type="int" editType=""/>
+     <Attribute name="NAME" typeName="String" precision="0" comment="" length="24" type="QString" editType=""/>
+     <Attribute name="NAME_LONG" typeName="String" precision="0" comment="" length="35" type="QString" editType=""/>
+     <Attribute name="BRK_A3" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="BRK_NAME" typeName="String" precision="0" comment="" length="32" type="QString" editType=""/>
+     <Attribute name="BRK_GROUP" typeName="String" precision="0" comment="" length="1" type="QString" editType=""/>
+     <Attribute name="ABBREV" typeName="String" precision="0" comment="" length="10" type="QString" editType=""/>
+     <Attribute name="POSTAL" typeName="String" precision="0" comment="" length="4" type="QString" editType=""/>
+     <Attribute name="FORMAL_EN" typeName="String" precision="0" comment="" length="52" type="QString" editType=""/>
+     <Attribute name="FORMAL_FR" typeName="String" precision="0" comment="" length="35" type="QString" editType=""/>
+     <Attribute name="NAME_CIAWF" typeName="String" precision="0" comment="" length="33" type="QString" editType=""/>
+     <Attribute name="NOTE_ADM0" typeName="String" precision="0" comment="" length="11" type="QString" editType=""/>
+     <Attribute name="NOTE_BRK" typeName="String" precision="0" comment="" length="42" type="QString" editType=""/>
+     <Attribute name="NAME_SORT" typeName="String" precision="0" comment="" length="35" type="QString" editType=""/>
+     <Attribute name="NAME_ALT" typeName="String" precision="0" comment="" length="14" type="QString" editType=""/>
+     <Attribute name="MAPCOLOR7" typeName="Integer" precision="0" comment="" length="1" type="int" editType=""/>
+     <Attribute name="MAPCOLOR8" typeName="Integer" precision="0" comment="" length="1" type="int" editType=""/>
+     <Attribute name="MAPCOLOR9" typeName="Integer" precision="0" comment="" length="1" type="int" editType=""/>
+     <Attribute name="MAPCOLOR13" typeName="Integer" precision="0" comment="" length="3" type="int" editType=""/>
+     <Attribute name="POP_EST" typeName="Real" precision="1" comment="" length="11" type="double" editType=""/>
+     <Attribute name="POP_RANK" typeName="Integer" precision="0" comment="" length="2" type="int" editType=""/>
+     <Attribute name="POP_YEAR" typeName="Integer" precision="0" comment="" length="4" type="int" editType=""/>
+     <Attribute name="GDP_MD" typeName="Integer" precision="0" comment="" length="8" type="int" editType=""/>
+     <Attribute name="GDP_YEAR" typeName="Integer" precision="0" comment="" length="4" type="int" editType=""/>
+     <Attribute name="ECONOMY" typeName="String" precision="0" comment="" length="26" type="QString" editType=""/>
+     <Attribute name="INCOME_GRP" typeName="String" precision="0" comment="" length="23" type="QString" editType=""/>
+     <Attribute name="FIPS_10" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ISO_A2" typeName="String" precision="0" comment="" length="5" type="QString" editType=""/>
+     <Attribute name="ISO_A2_EH" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ISO_A3" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ISO_A3_EH" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ISO_N3" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ISO_N3_EH" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="UN_A3" typeName="String" precision="0" comment="" length="4" type="QString" editType=""/>
+     <Attribute name="WB_A2" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="WB_A3" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="WOE_ID" typeName="Integer" precision="0" comment="" length="8" type="int" editType=""/>
+     <Attribute name="WOE_ID_EH" typeName="Integer" precision="0" comment="" length="8" type="int" editType=""/>
+     <Attribute name="WOE_NOTE" typeName="String" precision="0" comment="" length="167" type="QString" editType=""/>
+     <Attribute name="ADM0_ISO" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_DIFF" typeName="String" precision="0" comment="" length="1" type="QString" editType=""/>
+     <Attribute name="ADM0_TLC" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_US" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_FR" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_RU" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_ES" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_CN" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_TW" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_IN" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_NP" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_PK" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_DE" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_GB" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_BR" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_IL" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_PS" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_SA" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_EG" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_MA" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_PT" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_AR" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_JP" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_KO" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_VN" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_TR" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_ID" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_PL" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_GR" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_IT" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_NL" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_SE" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_BD" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_UA" typeName="String" precision="0" comment="" length="3" type="QString" editType=""/>
+     <Attribute name="ADM0_A3_UN" typeName="Integer" precision="0" comment="" length="3" type="int" editType=""/>
+     <Attribute name="ADM0_A3_WB" typeName="Integer" precision="0" comment="" length="3" type="int" editType=""/>
+     <Attribute name="CONTINENT" typeName="String" precision="0" comment="" length="23" type="QString" editType=""/>
+     <Attribute name="REGION_UN" typeName="String" precision="0" comment="" length="10" type="QString" editType=""/>
+     <Attribute name="SUBREGION" typeName="String" precision="0" comment="" length="25" type="QString" editType=""/>
+     <Attribute name="REGION_WB" typeName="String" precision="0" comment="" length="26" type="QString" editType=""/>
+     <Attribute name="NAME_LEN" typeName="Integer" precision="0" comment="" length="2" type="int" editType=""/>
+     <Attribute name="LONG_LEN" typeName="Integer" precision="0" comment="" length="2" type="int" editType=""/>
+     <Attribute name="ABBREV_LEN" typeName="Integer" precision="0" comment="" length="2" type="int" editType=""/>
+     <Attribute name="TINY" typeName="Integer" precision="0" comment="" length="3" type="int" editType=""/>
+     <Attribute name="HOMEPART" typeName="Integer" precision="0" comment="" length="3" type="int" editType=""/>
+     <Attribute name="MIN_ZOOM" typeName="Real" precision="1" comment="" length="2" type="double" editType=""/>
+     <Attribute name="MIN_LABEL" typeName="Real" precision="1" comment="" length="2" type="double" editType=""/>
+     <Attribute name="MAX_LABEL" typeName="Real" precision="1" comment="" length="3" type="double" editType=""/>
+     <Attribute name="LABEL_X" typeName="Real" precision="6" comment="" length="10" type="double" editType=""/>
+     <Attribute name="LABEL_Y" typeName="Real" precision="6" comment="" length="9" type="double" editType=""/>
+     <Attribute name="NE_ID" typeName="Integer64" precision="0" comment="" length="10" type="qlonglong" editType=""/>
+     <Attribute name="WIKIDATAID" typeName="String" precision="0" comment="" length="7" type="QString" editType=""/>
+     <Attribute name="NAME_AR" typeName="String" precision="0" comment="" length="57" type="QString" editType=""/>
+     <Attribute name="NAME_BN" typeName="String" precision="0" comment="" length="105" type="QString" editType=""/>
+     <Attribute name="NAME_DE" typeName="String" precision="0" comment="" length="40" type="QString" editType=""/>
+     <Attribute name="NAME_EN" typeName="String" precision="0" comment="" length="35" type="QString" editType=""/>
+     <Attribute name="NAME_ES" typeName="String" precision="0" comment="" length="41" type="QString" editType=""/>
+     <Attribute name="NAME_FA" typeName="String" precision="0" comment="" length="62" type="QString" editType=""/>
+     <Attribute name="NAME_FR" typeName="String" precision="0" comment="" length="44" type="QString" editType=""/>
+     <Attribute name="NAME_EL" typeName="String" precision="0" comment="" length="72" type="QString" editType=""/>
+     <Attribute name="NAME_HE" typeName="String" precision="0" comment="" length="68" type="QString" editType=""/>
+     <Attribute name="NAME_HI" typeName="String" precision="0" comment="" length="97" type="QString" editType=""/>
+     <Attribute name="NAME_HU" typeName="String" precision="0" comment="" length="40" type="QString" editType=""/>
+     <Attribute name="NAME_ID" typeName="String" precision="0" comment="" length="39" type="QString" editType=""/>
+     <Attribute name="NAME_IT" typeName="String" precision="0" comment="" length="36" type="QString" editType=""/>
+     <Attribute name="NAME_JA" typeName="String" precision="0" comment="" length="36" type="QString" editType=""/>
+     <Attribute name="NAME_KO" typeName="String" precision="0" comment="" length="33" type="QString" editType=""/>
+     <Attribute name="NAME_NL" typeName="String" precision="0" comment="" length="29" type="QString" editType=""/>
+     <Attribute name="NAME_PL" typeName="String" precision="0" comment="" length="47" type="QString" editType=""/>
+     <Attribute name="NAME_PT" typeName="String" precision="0" comment="" length="39" type="QString" editType=""/>
+     <Attribute name="NAME_RU" typeName="String" precision="0" comment="" length="86" type="QString" editType=""/>
+     <Attribute name="NAME_SV" typeName="String" precision="0" comment="" length="28" type="QString" editType=""/>
+     <Attribute name="NAME_TR" typeName="String" precision="0" comment="" length="41" type="QString" editType=""/>
+     <Attribute name="NAME_UK" typeName="String" precision="0" comment="" length="82" type="QString" editType=""/>
+     <Attribute name="NAME_UR" typeName="String" precision="0" comment="" length="66" type="QString" editType=""/>
+     <Attribute name="NAME_VI" typeName="String" precision="0" comment="" length="56" type="QString" editType=""/>
+     <Attribute name="NAME_ZH" typeName="String" precision="0" comment="" length="33" type="QString" editType=""/>
+     <Attribute name="NAME_ZHT" typeName="String" precision="0" comment="" length="33" type="QString" editType=""/>
+     <Attribute name="FCLASS_ISO" typeName="String" precision="0" comment="" length="24" type="QString" editType=""/>
+     <Attribute name="TLC_DIFF" typeName="String" precision="0" comment="" length="1" type="QString" editType=""/>
+     <Attribute name="FCLASS_TLC" typeName="String" precision="0" comment="" length="18" type="QString" editType=""/>
+     <Attribute name="FCLASS_US" typeName="String" precision="0" comment="" length="30" type="QString" editType=""/>
+     <Attribute name="FCLASS_FR" typeName="String" precision="0" comment="" length="15" type="QString" editType=""/>
+     <Attribute name="FCLASS_RU" typeName="String" precision="0" comment="" length="14" type="QString" editType=""/>
+     <Attribute name="FCLASS_ES" typeName="String" precision="0" comment="" length="12" type="QString" editType=""/>
+     <Attribute name="FCLASS_CN" typeName="String" precision="0" comment="" length="24" type="QString" editType=""/>
+     <Attribute name="FCLASS_TW" typeName="String" precision="0" comment="" length="15" type="QString" editType=""/>
+     <Attribute name="FCLASS_IN" typeName="String" precision="0" comment="" length="14" type="QString" editType=""/>
+     <Attribute name="FCLASS_NP" typeName="String" precision="0" comment="" length="24" type="QString" editType=""/>
+     <Attribute name="FCLASS_PK" typeName="String" precision="0" comment="" length="15" type="QString" editType=""/>
+     <Attribute name="FCLASS_DE" typeName="String" precision="0" comment="" length="15" type="QString" editType=""/>
+     <Attribute name="FCLASS_GB" typeName="String" precision="0" comment="" length="15" type="QString" editType=""/>
+     <Attribute name="FCLASS_BR" typeName="String" precision="0" comment="" length="12" type="QString" editType=""/>
+     <Attribute name="FCLASS_IL" typeName="String" precision="0" comment="" length="15" type="QString" editType=""/>
+     <Attribute name="FCLASS_PS" typeName="String" precision="0" comment="" length="15" type="QString" editType=""/>
+     <Attribute name="FCLASS_SA" typeName="String" precision="0" comment="" length="15" type="QString" editType=""/>
+     <Attribute name="FCLASS_EG" typeName="String" precision="0" comment="" length="24" type="QString" editType=""/>
+     <Attribute name="FCLASS_MA" typeName="String" precision="0" comment="" length="24" type="QString" editType=""/>
+     <Attribute name="FCLASS_PT" typeName="String" precision="0" comment="" length="15" type="QString" editType=""/>
+     <Attribute name="FCLASS_AR" typeName="String" precision="0" comment="" length="12" type="QString" editType=""/>
+     <Attribute name="FCLASS_JP" typeName="String" precision="0" comment="" length="15" type="QString" editType=""/>
+     <Attribute name="FCLASS_KO" typeName="String" precision="0" comment="" length="15" type="QString" editType=""/>
+     <Attribute name="FCLASS_VN" typeName="String" precision="0" comment="" length="12" type="QString" editType=""/>
+     <Attribute name="FCLASS_TR" typeName="String" precision="0" comment="" length="15" type="QString" editType=""/>
+     <Attribute name="FCLASS_ID" typeName="String" precision="0" comment="" length="24" type="QString" editType=""/>
+     <Attribute name="FCLASS_PL" typeName="String" precision="0" comment="" length="15" type="QString" editType=""/>
+     <Attribute name="FCLASS_GR" typeName="String" precision="0" comment="" length="12" type="QString" editType=""/>
+     <Attribute name="FCLASS_IT" typeName="String" precision="0" comment="" length="15" type="QString" editType=""/>
+     <Attribute name="FCLASS_NL" typeName="String" precision="0" comment="" length="15" type="QString" editType=""/>
+     <Attribute name="FCLASS_SE" typeName="String" precision="0" comment="" length="15" type="QString" editType=""/>
+     <Attribute name="FCLASS_BD" typeName="String" precision="0" comment="" length="24" type="QString" editType=""/>
+     <Attribute name="FCLASS_UA" typeName="String" precision="0" comment="" length="12" type="QString" editType=""/>
     </Attributes>
    </Layer>
   </Layer>
