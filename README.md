@@ -1,82 +1,176 @@
-![Logo](https://github.com/qwc-services/qwc-docker/blob/master/volumes/qwc2/assets/img/qwc-logo.svg?raw=true) Docker containers for QWC Services
+![Logo](https://github.com/qwc-services/qwc-docker/blob/master/volumes/qwc2/assets/img/qwc-logo.svg?raw=true) Docker QWC Custom + FileBrowser
 ==================================
 
-The QWC Services are a collection of microservices enhancing the functionality of the [QGIS Web Client](https://github.com/qgis/qwc2), including:
+# 📘 QGIS Web Stack (QWC2)
 
-- Authentication and permission control
-- Editing
-- Fulltext search
-- Permalinks/bookmarks
-- ...
+Documentação Técnica + Tutorial de Uso para Cliente
 
-This repository contains a sample setup for running QWC services with docker.
+---
 
-Documentation
--------------
+## 1. Visão Geral
 
-The documentation is available at [qwc-services.github.io](https://qwc-services.github.io/).
+Esta aplicação disponibiliza **publicação automática de projetos QGIS na Web**, utilizando **QGIS Server + QWC2 + FileBrowser**, com:
 
-Quick start
------------
+* Upload via interface web (FileBrowser)
+* Detecção automática de projetos
+* Conversão segura de `.qgz` para `.qgs`
+* Unzip automatizado
+* Controle de permissões por usuário/grupo
+* Persistência de dados
+* Frontend customizado
+---
 
-See [qwc-services.github.io/master/QuickStart/](https://qwc-services.github.io/master/QuickStart/).
+## 2. Arquitetura Geral
 
-Versioning
-----------
+Componentes principais:
 
-Since February 2023 a new long-term-support branch of QWC2 and its services has been introduced. The respective Docker images are tagged as `vYYYY.x-lts` (i.e. `v2023.0-lts`). This branch will receive bugfix updates for approximately one year. The sample `docker-compose-example.yml` references these images.
+* **QGIS Desktop** – Criação dos mapas
+* **FileBrowser** – Upload dos projetos
+* **QGIS Automator** – Bot de automação (monitoramento + permissões + unzip)
+* **QGIS Server** – Renderização dos mapas
+* **QWC Config Generator** – Geração dinâmica de configuração
+* **QWC Map Viewer** – Interface Web
+* **QWC Admin GUI** – Gestão de usuários e permissões
+* **PostgreSQL/PostGIS** – Persistência de dados
 
-The latest versions of QWC2 and its services is available as before, tagged as `vYYYY-MM-DD`.
+Fluxo resumido:
 
-Health checks for Kubernetes
-----------------------------
+```
+QGIS Desktop → FileBrowser → Automator → QGIS Server → QWC2
+```
 
-Health checks are a simple way to let the system know if an instance of the app is working or not working. If an instance of the app is not working, then other services should not access it or send a request to it. Instead, requests should be sent to another instance of the app that is ready, or retried at a later time. The system should also bring the app back to a healthy state.
+---
 
-### Readyness:
+## 3. Estrutura de Pastas (Obrigatório)
 
-Readiness probes are designed to let Kubernetes know when the app is ready to serve traffic. Kubernetes makes sure the readiness probe passes before allowing a service to send traffic to the pod. If a readiness probe starts to fail, Kubernetes stops sending traffic to the pod until it passes.
+### ❌ Estrutura incorreta (não usar)
 
-**Check is available at: `/ready`**
+```
+/projects
+├── mapa1.qgs
+├── dados.shp
+├── dados.dbf
+├── mapa2.qgs
+```
 
-Example check:
+### ✅ Estrutura correta (por mapa/cliente)
 
-* Return ok, if web service is initialized and running
+```
+/projects
+├── mapa_mundi_v1/
+│   ├── mapa_mundi_v1.qgs
+│   ├── paises.shp
+│   ├── paises.dbf
+│   └── paises.shx
+│
+├── mapa_minas_gerais/
+│   ├── mg_transporte.qgs
+│   ├── rodovias.shp
+│   └── cidades.gpkg
+```
 
-### Liveness:
+📌 **Regra de ouro:**
 
-**Check is available at: `/healthz`**
+> O arquivo `.qgs` ou `.qgz` deve ficar **dentro da pasta do mapa**, junto com os dados.
 
-Liveness probes let Kubernetes know if the app is alive or dead. If the app is alive, then Kubernetes leaves it alone. If the app is dead, Kubernetes removes the Pod and starts a new one to replace it.
+---
 
-Example checks:
+## 4. Configuração Essencial no QGIS Desktop (PASSO MAIS IMPORTANTE)
 
-* Check database connection (Example service: `qwc-admin-gui`)
-* Check if all data files are available and readable (Example service: `qwc-elevation-service`)
+Antes de subir qualquer projeto para o servidor:
 
-SELinux
--------
+### 4.1 Ativar Caminhos Relativos
 
-If you have SELinux enabled, you will need to sandbox certain files and ports to allow the Docker containers access. You can run `sudo scripts/set_permissions.sh QWC_UID QWC_GID`
-to do this. Please ensure that the `QWC_UID` and `QWC_GID` in the script match the `SERVICE_UID` and `SERVICE_GID` set in the docker-compose file.
+1. Abra o projeto no **QGIS Desktop**
+2. Vá em **Projeto → Propriedades → Geral**
+3. Em **Salvar caminhos**, selecione **Relativo**
+4. Salve o projeto **na mesma pasta dos dados**
 
+### ❗ Por que isso é crítico?
 
-Development
------------
+* ❌ Caminho absoluto:
 
-Create a QWC services dir:
+  ```
+  C:/Users/Joao/Mapas/dados.shp
+  ```
 
-    mkdir qwc-services
-    cd qwc-services/
+  → Não funciona no Docker
 
-Clone the desired service, i.e. the `qwc-config-service`:
+* ✅ Caminho relativo:
 
-    git clone https://github.com/qwc-services/qwc-config-service.git
+  ```
+  ./dados.shp
+  ```
 
-Configure `docker-compose.yml` to build a local image:
+  → Funciona em qualquer ambiente
 
-    qwc-config-service:
-      # image: docker.io/sourcepole/qwc-config-generator:latest-lts
-      build:
-        context: ./qwc-services/qwc-config-generator
-      ...
+---
+
+## 5. Regras de Nomeação (Muito Importante)
+
+* ❌ Não usar acentos
+* ❌ Não usar espaços
+* ❌ Não repetir nomes de projetos
+
+### Exemplo correto:
+
+```
+vicosa_teste.qgs
+analise_ambiental.qgs
+mapa_clientex.qgs
+```
+
+📌 Motivo técnico:
+
+O sistema do QGIS usa o **nome do arquivo** como identificador único do mapa.
+
+---
+
+## 6. Upload do Projeto (Passo a Passo )
+
+### No computador local:
+
+1. Crie uma pasta com o nome do mapa
+2. Coloque o `.qgs` ou `.qgz`  e todos os dados dentro
+3. Copacte tudo em um .zip
+
+### No servidor (FileBrowser):
+
+1. Acesse o FileBrowser
+2. Entre em `/projects`
+3. Crie a pasta do mapa
+4. Faça upload dos arquivos ou do .zip.
+
+---
+
+### No QGIS WEB:
+
+1. Acesse o o painel ADMIN.
+2. Na aba 'x' aperte 'x'
+3. Verifique na pagina principal de o mapa aparece em 'theme'
+
+---
+
+## 7. Automação (QGIS Automator)
+
+O sistema possui um **bot automático** que:
+
+* Detecta upload de `.zip` ou `.qgz`
+* Extrai o conteúdo
+* Converte `.qgz → .qgs`
+* Ajusta permissões (`chmod 777`)
+
+---
+
+---
+
+## 12. Boas Práticas (Resumo para o Cliente)
+
+✔ Sempre usar caminhos relativos
+✔ Sempre criar uma pasta por mapa
+✔ Evitar acentos e espaços
+✔ Usar nomes únicos
+✔ Subir apenas arquivos finais (sem ZIP desnecessário)
+
+---
+
