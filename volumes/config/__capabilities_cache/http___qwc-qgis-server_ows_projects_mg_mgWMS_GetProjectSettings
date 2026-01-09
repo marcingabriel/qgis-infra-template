@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WMS_Capabilities xmlns:qgs="http://www.qgis.org/wms" xmlns="http://www.opengis.net/wms" xmlns:sld="http://www.opengis.net/sld" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.3.0" xsi:schemaLocation="http://www.opengis.net/wms http://schemas.opengis.net/wms/1.3.0/capabilities_1_3_0.xsd http://www.opengis.net/sld http://schemas.opengis.net/sld/1.1.0/sld_capabilities.xsd http://www.qgis.org/wms http://qwc-qgis-server/ows/projects/mg/mg?SERVICE=WMS&amp;REQUEST=GetSchemaExtension">
+<WMS_Capabilities xmlns:qgs="http://www.qgis.org/wms" version="1.3.0" xmlns="http://www.opengis.net/wms" xsi:schemaLocation="http://www.opengis.net/wms http://schemas.opengis.net/wms/1.3.0/capabilities_1_3_0.xsd http://www.opengis.net/sld http://schemas.opengis.net/sld/1.1.0/sld_capabilities.xsd http://www.qgis.org/wms http://qwc-qgis-server/ows/projects/mg/mg?SERVICE=WMS&amp;REQUEST=GetSchemaExtension" xmlns:sld="http://www.opengis.net/sld" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
  <Service>
   <Name>WMS</Name>
   <Title>Untitled</Title>
   <KeywordList>
    <Keyword vocabulary="ISO">infoMapAccessService</Keyword>
   </KeywordList>
-  <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg" xlink:type="simple"/>
+  <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg" xmlns:xlink="http://www.w3.org/1999/xlink"/>
   <Fees>conditions unknown</Fees>
   <AccessConstraints>None</AccessConstraints>
  </Service>
@@ -17,7 +17,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?" xlink:type="simple"/>
+       <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?" xmlns:xlink="http://www.w3.org/1999/xlink"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -32,7 +32,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?" xlink:type="simple"/>
+       <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?" xmlns:xlink="http://www.w3.org/1999/xlink"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -48,7 +48,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?" xlink:type="simple"/>
+       <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?" xmlns:xlink="http://www.w3.org/1999/xlink"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -60,7 +60,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?" xlink:type="simple"/>
+       <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?" xmlns:xlink="http://www.w3.org/1999/xlink"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -70,7 +70,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?" xlink:type="simple"/>
+       <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?" xmlns:xlink="http://www.w3.org/1999/xlink"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -80,7 +80,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?" xlink:type="simple"/>
+       <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?" xmlns:xlink="http://www.w3.org/1999/xlink"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -92,7 +92,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?" xlink:type="simple"/>
+       <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?" xmlns:xlink="http://www.w3.org/1999/xlink"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -101,7 +101,7 @@
   <Exception>
    <Format>XML</Format>
   </Exception>
-  <sld:UserDefinedSymbolization InlineFeature="0" UserStyle="1" SupportSLD="1" RemoteWCS="0" RemoteWFS="0" UserLayer="0"/>
+  <sld:UserDefinedSymbolization UserStyle="1" RemoteWCS="0" SupportSLD="1" UserLayer="0" InlineFeature="0" RemoteWFS="0"/>
   <Layer queryable="1">
    <Title>Untitled</Title>
    <KeywordList>
@@ -116,10 +116,10 @@
     <southBoundLatitude>-22.921722</southBoundLatitude>
     <northBoundLatitude>-14.233005</northBoundLatitude>
    </EX_GeographicBoundingBox>
-   <BoundingBox maxx="-4436755.631" maxy="-1600962.351" miny="-2622554.859" minx="-5682486.524" CRS="EPSG:3857"/>
-   <BoundingBox maxx="-14.233005" maxy="-39.856053" miny="-51.046645" minx="-22.921722" CRS="EPSG:4326"/>
+   <BoundingBox miny="-2622554.859" CRS="EPSG:3857" minx="-5682486.524" maxy="-1600962.351" maxx="-4436755.631"/>
+   <BoundingBox miny="-51.046645" CRS="EPSG:4326" minx="-22.921722" maxy="-39.856053" maxx="-14.233005"/>
    <TreeName></TreeName>
-   <Layer visibilityChecked="1" geometryType="MultiPolygon" displayField="nomuf" visible="1" expanded="1" queryable="1" opacity="1">
+   <Layer opacity="1" expanded="1" displayField="nomuf" visible="1" geometryType="MultiPolygon" queryable="1" visibilityChecked="1">
     <Name>ide_1101_mg_unidade_federacao_pol</Name>
     <Title>ide_1101_mg_unidade_federacao_pol</Title>
     <CRS>CRS:84</CRS>
@@ -131,20 +131,20 @@
      <southBoundLatitude>-22.921722</southBoundLatitude>
      <northBoundLatitude>-14.233005</northBoundLatitude>
     </EX_GeographicBoundingBox>
-    <BoundingBox maxx="-4436755.631" maxy="-1600962.351" miny="-2622554.859" minx="-5682486.524" CRS="EPSG:3857"/>
-    <BoundingBox maxx="-14.233005" maxy="-39.856053" miny="-51.046645" minx="-22.921722" CRS="EPSG:4326"/>
+    <BoundingBox miny="-2622554.859" CRS="EPSG:3857" minx="-5682486.524" maxy="-1600962.351" maxx="-4436755.631"/>
+    <BoundingBox miny="-51.046645" CRS="EPSG:4326" minx="-22.921722" maxy="-39.856053" maxx="-14.233005"/>
     <Style>
      <Name>padrão</Name>
      <Title>padrão</Title>
      <LegendURL>
       <Format>image/png</Format>
-      <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?SERVICE=WMS&amp;VERSION=1.3.0&amp;REQUEST=GetLegendGraphic&amp;LAYER=ide_1101_mg_unidade_federacao_pol&amp;FORMAT=image/png&amp;STYLE=padrão&amp;SLD_VERSION=1.1.0" xlink:type="simple"/>
+      <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/mg/mg?SERVICE=WMS&amp;VERSION=1.3.0&amp;REQUEST=GetLegendGraphic&amp;LAYER=ide_1101_mg_unidade_federacao_pol&amp;FORMAT=image/png&amp;STYLE=padrão&amp;SLD_VERSION=1.1.0" xmlns:xlink="http://www.w3.org/1999/xlink"/>
      </LegendURL>
     </Style>
     <TreeName>ide_1101_mg_unidade_federacao_pol</TreeName>
     <Attributes>
-     <Attribute name="nomuf" typeName="String" precision="0" comment="" length="254" type="QString" editType=""/>
-     <Attribute name="geocodigo" typeName="String" precision="0" comment="" length="254" type="QString" editType=""/>
+     <Attribute comment="" name="nomuf" type="QString" precision="0" typeName="String" length="254" editType=""/>
+     <Attribute comment="" name="geocodigo" type="QString" precision="0" typeName="String" length="254" editType=""/>
     </Attributes>
    </Layer>
   </Layer>

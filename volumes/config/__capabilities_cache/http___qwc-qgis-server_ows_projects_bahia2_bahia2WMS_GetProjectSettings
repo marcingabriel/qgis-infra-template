@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WMS_Capabilities xmlns:qgs="http://www.qgis.org/wms" xmlns="http://www.opengis.net/wms" xmlns:sld="http://www.opengis.net/sld" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.3.0" xsi:schemaLocation="http://www.opengis.net/wms http://schemas.opengis.net/wms/1.3.0/capabilities_1_3_0.xsd http://www.opengis.net/sld http://schemas.opengis.net/sld/1.1.0/sld_capabilities.xsd http://www.qgis.org/wms http://qwc-qgis-server/ows/projects/bahia2/bahia2?SERVICE=WMS&amp;REQUEST=GetSchemaExtension">
+<WMS_Capabilities xmlns:qgs="http://www.qgis.org/wms" version="1.3.0" xmlns="http://www.opengis.net/wms" xsi:schemaLocation="http://www.opengis.net/wms http://schemas.opengis.net/wms/1.3.0/capabilities_1_3_0.xsd http://www.opengis.net/sld http://schemas.opengis.net/sld/1.1.0/sld_capabilities.xsd http://www.qgis.org/wms http://qwc-qgis-server/ows/projects/bahia2/bahia2?SERVICE=WMS&amp;REQUEST=GetSchemaExtension" xmlns:sld="http://www.opengis.net/sld" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
  <Service>
   <Name>WMS</Name>
   <Title>Untitled</Title>
   <KeywordList>
    <Keyword vocabulary="ISO">infoMapAccessService</Keyword>
   </KeywordList>
-  <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/bahia2/bahia2" xlink:type="simple"/>
+  <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/bahia2/bahia2" xmlns:xlink="http://www.w3.org/1999/xlink"/>
   <Fees>conditions unknown</Fees>
   <AccessConstraints>None</AccessConstraints>
  </Service>
@@ -17,7 +17,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/bahia2/bahia2?" xlink:type="simple"/>
+       <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/bahia2/bahia2?" xmlns:xlink="http://www.w3.org/1999/xlink"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -32,7 +32,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/bahia2/bahia2?" xlink:type="simple"/>
+       <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/bahia2/bahia2?" xmlns:xlink="http://www.w3.org/1999/xlink"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -48,7 +48,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/bahia2/bahia2?" xlink:type="simple"/>
+       <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/bahia2/bahia2?" xmlns:xlink="http://www.w3.org/1999/xlink"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -60,7 +60,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/bahia2/bahia2?" xlink:type="simple"/>
+       <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/bahia2/bahia2?" xmlns:xlink="http://www.w3.org/1999/xlink"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -70,7 +70,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/bahia2/bahia2?" xlink:type="simple"/>
+       <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/bahia2/bahia2?" xmlns:xlink="http://www.w3.org/1999/xlink"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -80,7 +80,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/bahia2/bahia2?" xlink:type="simple"/>
+       <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/bahia2/bahia2?" xmlns:xlink="http://www.w3.org/1999/xlink"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -92,7 +92,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/bahia2/bahia2?" xlink:type="simple"/>
+       <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/bahia2/bahia2?" xmlns:xlink="http://www.w3.org/1999/xlink"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -101,7 +101,7 @@
   <Exception>
    <Format>XML</Format>
   </Exception>
-  <sld:UserDefinedSymbolization InlineFeature="0" UserStyle="1" SupportSLD="1" RemoteWCS="0" RemoteWFS="0" UserLayer="0"/>
+  <sld:UserDefinedSymbolization UserStyle="1" RemoteWCS="0" SupportSLD="1" UserLayer="0" InlineFeature="0" RemoteWFS="0"/>
   <Layer queryable="1">
    <Title>Untitled</Title>
    <KeywordList>
@@ -117,11 +117,11 @@
     <southBoundLatitude>-18.348561</southBoundLatitude>
     <northBoundLatitude>-8.53282</northBoundLatitude>
    </EX_GeographicBoundingBox>
-   <BoundingBox maxx="-4156797.436" maxy="-953400.014" miny="-2078387.542" minx="-5184959.605" CRS="EPSG:3857"/>
-   <BoundingBox maxx="-8.53282" maxy="-37.341146" miny="-46.577285" minx="-18.348561" CRS="EPSG:4326"/>
-   <BoundingBox maxx="-8.53282" maxy="-37.341146" miny="-46.577285" minx="-18.348561" CRS="EPSG:4674"/>
+   <BoundingBox miny="-2078387.542" CRS="EPSG:3857" minx="-5184959.605" maxy="-953400.014" maxx="-4156797.436"/>
+   <BoundingBox miny="-46.577285" CRS="EPSG:4326" minx="-18.348561" maxy="-37.341146" maxx="-8.53282"/>
+   <BoundingBox miny="-46.577285" CRS="EPSG:4674" minx="-18.348561" maxy="-37.341146" maxx="-8.53282"/>
    <TreeName></TreeName>
-   <Layer visibilityChecked="1" geometryType="MultiPolygon" displayField="CD_UF" visible="1" expanded="1" queryable="1" opacity="1">
+   <Layer opacity="1" expanded="1" displayField="CD_UF" visible="1" geometryType="MultiPolygon" queryable="1" visibilityChecked="1">
     <Name>BA_UF_2024</Name>
     <Title>BA_UF_2024</Title>
     <CRS>CRS:84</CRS>
@@ -134,26 +134,26 @@
      <southBoundLatitude>-18.348561</southBoundLatitude>
      <northBoundLatitude>-8.53282</northBoundLatitude>
     </EX_GeographicBoundingBox>
-    <BoundingBox maxx="-4156797.436" maxy="-953400.014" miny="-2078387.542" minx="-5184959.605" CRS="EPSG:3857"/>
-    <BoundingBox maxx="-8.53282" maxy="-37.341146" miny="-46.577285" minx="-18.348561" CRS="EPSG:4326"/>
-    <BoundingBox maxx="-8.53282" maxy="-37.341146" miny="-46.577285" minx="-18.348561" CRS="EPSG:4674"/>
+    <BoundingBox miny="-2078387.542" CRS="EPSG:3857" minx="-5184959.605" maxy="-953400.014" maxx="-4156797.436"/>
+    <BoundingBox miny="-46.577285" CRS="EPSG:4326" minx="-18.348561" maxy="-37.341146" maxx="-8.53282"/>
+    <BoundingBox miny="-46.577285" CRS="EPSG:4674" minx="-18.348561" maxy="-37.341146" maxx="-8.53282"/>
     <Style>
      <Name>padrão</Name>
      <Title>padrão</Title>
      <LegendURL>
       <Format>image/png</Format>
-      <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/bahia2/bahia2?SERVICE=WMS&amp;VERSION=1.3.0&amp;REQUEST=GetLegendGraphic&amp;LAYER=BA_UF_2024&amp;FORMAT=image/png&amp;STYLE=padrão&amp;SLD_VERSION=1.1.0" xlink:type="simple"/>
+      <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/bahia2/bahia2?SERVICE=WMS&amp;VERSION=1.3.0&amp;REQUEST=GetLegendGraphic&amp;LAYER=BA_UF_2024&amp;FORMAT=image/png&amp;STYLE=padrão&amp;SLD_VERSION=1.1.0" xmlns:xlink="http://www.w3.org/1999/xlink"/>
      </LegendURL>
     </Style>
     <TreeName>BA_UF_2024</TreeName>
     <Attributes>
-     <Attribute name="CD_UF" typeName="String" precision="0" comment="" length="2" type="QString" editType=""/>
-     <Attribute name="NM_UF" typeName="String" precision="0" comment="" length="50" type="QString" editType=""/>
-     <Attribute name="SIGLA_UF" typeName="String" precision="0" comment="" length="2" type="QString" editType=""/>
-     <Attribute name="CD_REGIA" typeName="String" precision="0" comment="" length="1" type="QString" editType=""/>
-     <Attribute name="NM_REGIA" typeName="String" precision="0" comment="" length="20" type="QString" editType=""/>
-     <Attribute name="SIGLA_RG" typeName="String" precision="0" comment="" length="2" type="QString" editType=""/>
-     <Attribute name="AREA_KM2" typeName="Real" precision="3" comment="" length="11" type="double" editType=""/>
+     <Attribute comment="" name="CD_UF" type="QString" precision="0" typeName="String" length="2" editType=""/>
+     <Attribute comment="" name="NM_UF" type="QString" precision="0" typeName="String" length="50" editType=""/>
+     <Attribute comment="" name="SIGLA_UF" type="QString" precision="0" typeName="String" length="2" editType=""/>
+     <Attribute comment="" name="CD_REGIA" type="QString" precision="0" typeName="String" length="1" editType=""/>
+     <Attribute comment="" name="NM_REGIA" type="QString" precision="0" typeName="String" length="20" editType=""/>
+     <Attribute comment="" name="SIGLA_RG" type="QString" precision="0" typeName="String" length="2" editType=""/>
+     <Attribute comment="" name="AREA_KM2" type="double" precision="3" typeName="Real" length="11" editType=""/>
     </Attributes>
    </Layer>
   </Layer>

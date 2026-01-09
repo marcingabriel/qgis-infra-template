@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<WMS_Capabilities xmlns:qgs="http://www.qgis.org/wms" xmlns="http://www.opengis.net/wms" xmlns:sld="http://www.opengis.net/sld" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.3.0" xsi:schemaLocation="http://www.opengis.net/wms http://schemas.opengis.net/wms/1.3.0/capabilities_1_3_0.xsd http://www.opengis.net/sld http://schemas.opengis.net/sld/1.1.0/sld_capabilities.xsd http://www.qgis.org/wms http://qwc-qgis-server/ows/projects/novo/minas?SERVICE=WMS&amp;REQUEST=GetSchemaExtension">
+<WMS_Capabilities xmlns:qgs="http://www.qgis.org/wms" version="1.3.0" xmlns="http://www.opengis.net/wms" xsi:schemaLocation="http://www.opengis.net/wms http://schemas.opengis.net/wms/1.3.0/capabilities_1_3_0.xsd http://www.opengis.net/sld http://schemas.opengis.net/sld/1.1.0/sld_capabilities.xsd http://www.qgis.org/wms http://qwc-qgis-server/ows/projects/novo/minas?SERVICE=WMS&amp;REQUEST=GetSchemaExtension" xmlns:sld="http://www.opengis.net/sld" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
  <Service>
   <Name>WMS</Name>
   <Title>Untitled</Title>
   <KeywordList>
    <Keyword vocabulary="ISO">infoMapAccessService</Keyword>
   </KeywordList>
-  <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/novo/minas" xlink:type="simple"/>
+  <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/novo/minas" xmlns:xlink="http://www.w3.org/1999/xlink"/>
   <Fees>conditions unknown</Fees>
   <AccessConstraints>None</AccessConstraints>
  </Service>
@@ -17,7 +17,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/novo/minas?" xlink:type="simple"/>
+       <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/novo/minas?" xmlns:xlink="http://www.w3.org/1999/xlink"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -32,7 +32,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/novo/minas?" xlink:type="simple"/>
+       <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/novo/minas?" xmlns:xlink="http://www.w3.org/1999/xlink"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -48,7 +48,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/novo/minas?" xlink:type="simple"/>
+       <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/novo/minas?" xmlns:xlink="http://www.w3.org/1999/xlink"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -60,7 +60,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/novo/minas?" xlink:type="simple"/>
+       <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/novo/minas?" xmlns:xlink="http://www.w3.org/1999/xlink"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -70,7 +70,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/novo/minas?" xlink:type="simple"/>
+       <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/novo/minas?" xmlns:xlink="http://www.w3.org/1999/xlink"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -80,7 +80,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/novo/minas?" xlink:type="simple"/>
+       <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/novo/minas?" xmlns:xlink="http://www.w3.org/1999/xlink"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -92,7 +92,7 @@
     <DCPType>
      <HTTP>
       <Get>
-       <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/novo/minas?" xlink:type="simple"/>
+       <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/novo/minas?" xmlns:xlink="http://www.w3.org/1999/xlink"/>
       </Get>
      </HTTP>
     </DCPType>
@@ -101,7 +101,7 @@
   <Exception>
    <Format>XML</Format>
   </Exception>
-  <sld:UserDefinedSymbolization InlineFeature="0" UserStyle="1" SupportSLD="1" RemoteWCS="0" RemoteWFS="0" UserLayer="0"/>
+  <sld:UserDefinedSymbolization UserStyle="1" RemoteWCS="0" SupportSLD="1" UserLayer="0" InlineFeature="0" RemoteWFS="0"/>
   <Layer queryable="1">
    <Title>Untitled</Title>
    <KeywordList>
@@ -117,11 +117,11 @@
     <southBoundLatitude>-33.751178</southBoundLatitude>
     <northBoundLatitude>5.26962</northBoundLatitude>
    </EX_GeographicBoundingBox>
-   <BoundingBox maxx="-3211304.584" maxy="587440.126" miny="-3995440.045" minx="-8236173.982" CRS="EPSG:3857"/>
-   <BoundingBox maxx="5.26962" maxy="-28.847639" miny="-73.98681" minx="-33.751178" CRS="EPSG:4326"/>
-   <BoundingBox maxx="5.26962" maxy="-28.847639" miny="-73.98681" minx="-33.751178" CRS="EPSG:4674"/>
+   <BoundingBox miny="-3995440.045" CRS="EPSG:3857" minx="-8236173.982" maxy="587440.126" maxx="-3211304.584"/>
+   <BoundingBox miny="-73.98681" CRS="EPSG:4326" minx="-33.751178" maxy="-28.847639" maxx="5.26962"/>
+   <BoundingBox miny="-73.98681" CRS="EPSG:4674" minx="-33.751178" maxy="-28.847639" maxx="5.26962"/>
    <TreeName></TreeName>
-   <Layer visibilityChecked="1" geometryType="MultiPolygon" displayField="CD_REGIA" visible="1" expanded="1" queryable="1" opacity="1">
+   <Layer opacity="1" expanded="1" displayField="CD_REGIA" visible="1" geometryType="MultiPolygon" queryable="1" visibilityChecked="1">
     <Name>BR_Regioes_2024</Name>
     <Title>BR_Regioes_2024</Title>
     <CRS>CRS:84</CRS>
@@ -134,23 +134,23 @@
      <southBoundLatitude>-33.751178</southBoundLatitude>
      <northBoundLatitude>5.26962</northBoundLatitude>
     </EX_GeographicBoundingBox>
-    <BoundingBox maxx="-3211304.584" maxy="587440.126" miny="-3995440.045" minx="-8236173.982" CRS="EPSG:3857"/>
-    <BoundingBox maxx="5.26962" maxy="-28.847639" miny="-73.98681" minx="-33.751178" CRS="EPSG:4326"/>
-    <BoundingBox maxx="5.26962" maxy="-28.847639" miny="-73.98681" minx="-33.751178" CRS="EPSG:4674"/>
+    <BoundingBox miny="-3995440.045" CRS="EPSG:3857" minx="-8236173.982" maxy="587440.126" maxx="-3211304.584"/>
+    <BoundingBox miny="-73.98681" CRS="EPSG:4326" minx="-33.751178" maxy="-28.847639" maxx="5.26962"/>
+    <BoundingBox miny="-73.98681" CRS="EPSG:4674" minx="-33.751178" maxy="-28.847639" maxx="5.26962"/>
     <Style>
      <Name>padrão</Name>
      <Title>padrão</Title>
      <LegendURL>
       <Format>image/png</Format>
-      <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://qwc-qgis-server/ows/projects/novo/minas?SERVICE=WMS&amp;VERSION=1.3.0&amp;REQUEST=GetLegendGraphic&amp;LAYER=BR_Regioes_2024&amp;FORMAT=image/png&amp;STYLE=padrão&amp;SLD_VERSION=1.1.0" xlink:type="simple"/>
+      <OnlineResource xlink:type="simple" xlink:href="http://qwc-qgis-server/ows/projects/novo/minas?SERVICE=WMS&amp;VERSION=1.3.0&amp;REQUEST=GetLegendGraphic&amp;LAYER=BR_Regioes_2024&amp;FORMAT=image/png&amp;STYLE=padrão&amp;SLD_VERSION=1.1.0" xmlns:xlink="http://www.w3.org/1999/xlink"/>
      </LegendURL>
     </Style>
     <TreeName>BR_Regioes_2024</TreeName>
     <Attributes>
-     <Attribute name="CD_REGIA" typeName="String" precision="0" comment="" length="1" type="QString" editType=""/>
-     <Attribute name="NM_REGIA" typeName="String" precision="0" comment="" length="20" type="QString" editType=""/>
-     <Attribute name="SIGLA_RG" typeName="String" precision="0" comment="" length="2" type="QString" editType=""/>
-     <Attribute name="AREA_KM2" typeName="Real" precision="3" comment="" length="11" type="double" editType=""/>
+     <Attribute comment="" name="CD_REGIA" type="QString" precision="0" typeName="String" length="1" editType=""/>
+     <Attribute comment="" name="NM_REGIA" type="QString" precision="0" typeName="String" length="20" editType=""/>
+     <Attribute comment="" name="SIGLA_RG" type="QString" precision="0" typeName="String" length="2" editType=""/>
+     <Attribute comment="" name="AREA_KM2" type="double" precision="3" typeName="Real" length="11" editType=""/>
     </Attributes>
    </Layer>
   </Layer>

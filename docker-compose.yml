@@ -19,10 +19,11 @@ services:
     container_name: qwc_config_db
     environment:
       POSTGRES_PASSWORD: 'postgres123'
+      PGDATA: /var/lib/postgresql/data/pgdata
     volumes:
-      - ./volumes/db:/var/lib/postgresql/data
-      # IMPORTANTE: Descomentei isso. Ele cria a estrutura inicial que estava faltando!
-      - ./volumes/demo-data/setup-demo-data.sh:/docker-entrypoint-initdb.d/2_setup-demo-data.sh
+      - qwc_db_data:/var/lib/postgresql/data
+      # IMPORTANTE: Ele cria a estrutura inicial que estava faltando! 
+      #- ./volumes/demo-data/setup-demo-data.sh:/docker-entrypoint-initdb.d/2_setup-demo-data.sh
     networks:
       - qwc_internal_net
     healthcheck:
@@ -129,6 +130,7 @@ services:
     volumes:
       - ./pg_service.conf:/tmp/pg_service.conf:ro
       - ./volumes/config:/srv/qwc_service/config:ro
+      - ./index_custom.html:/srv/qwc_service/config/default/index.html
 
   qwc-admin-gui:
     image: sourcepole/qwc-admin-gui:latest-2025-lts
@@ -186,6 +188,7 @@ services:
 volumes:
   qgis_data: # Volume compartilhado (Projetos)
   pg_data:   # Seus dados de mapa
+  qwc_db_data: # Dados do banco de configuração do QWC
 
 networks:
   qwc_internal_net:
