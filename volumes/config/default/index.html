@@ -1,4 +1,3 @@
-<!-- Build version  <%= htmlWebpackPlugin.options.build %> -->
 <!DOCTYPE html>
 <html>
     <head>
@@ -6,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui" />
         <meta name="HandheldFriendly" content="true" />
         <meta name="mobile-web-app-capable" content="yes" />
-        <title>QGIS Web Client 2</title>
+        <title>QGIS IDATASPACE</title>
         <link rel="stylesheet" type="text/css" href="assets/css/qwc2.css" />
         <link rel="stylesheet" type="text/css" href="assets/css/colorschemes.css" />
         <link rel="apple-touch-icon" href="assets/img/app_icon.png"/>
@@ -15,46 +14,97 @@
         <link rel="apple-touch-icon" sizes="144x144" href="assets/img/app_icon_144.png"/>
         <link rel="icon" href="assets/img/favicon.ico" />
         <style type="text/css">
-        div#splash {
-            position: fixed;
-            left: 0;
-            right: 0;
-            top: 0;
-            bottom: 0;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+        /* Loading Styles */
+        div#splash { position: fixed; left: 0; right: 0; top: 0; bottom: 0; display: flex; align-items: center; justify-content: center; background: white; z-index: 9999; }
+        .lds-dual-ring { display: inline-block; width: 80px; height: 80px; }
+        .lds-dual-ring:after { content: " "; display: block; width: 64px; height: 64px; margin: 8px; border-radius: 50%; border: 6px solid #595959; border-color: #595959 transparent #595959 transparent; animation: lds-dual-ring 1.2s linear infinite; }
+        @keyframes lds-dual-ring { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+        /* --- CORREÇÃO DO HOVER PARA OS DOIS BOTÕES --- */
+        #btn-filebrowser, #btn-qwcadmin {
+            transition: background-color 0.25s;
         }
-        .lds-dual-ring {
-            display: inline-block;
-            width: 80px;
-            height: 80px;
-        }
-        .lds-dual-ring:after {
-            content: " ";
-            display: block;
-            width: 64px;
-            height: 64px;
-            margin: 8px;
-            border-radius: 50%;
-            border: 6px solid #595959;
-            border-color: #595959 transparent #595959 transparent;
-            animation: lds-dual-ring 1.2s linear infinite;
-        }
-        @keyframes lds-dual-ring {
-            0% {
-                transform: rotate(0deg);
-            }
-            100% {
-                transform: rotate(360deg);
-            }
+        #btn-filebrowser:hover, #btn-qwcadmin:hover {
+            background-color: #ffffff !important;
         }
         </style>
-        <!--<script type="text/javascript" src="assets/searchProviders.js" ></script>-->
+
         <script type="text/javascript">
         window.addEventListener("load", function(ev) {
             document.getElementById('splash').style.display = 'none';
         }, false);
+
+        // --- INÍCIO SCRIPT OTIMIZADO DEVOPS ---
+        document.addEventListener("DOMContentLoaded", function() {
+            
+            function injectButtons() {
+                // Tenta encontrar o menu
+                const menuList = document.querySelector('ul.appmenu-menu');
+                if (!menuList) return;
+
+                // --- BOTÃO 1: UPLOAD MAPS ---
+                if (!document.getElementById('btn-filebrowser')) {
+                    const liUpload = document.createElement('li');
+                    liUpload.id = 'btn-filebrowser';
+                    liUpload.className = 'appmenu-leaf';
+                    liUpload.innerHTML = `
+                        <span class="icon icon-import icon_xlarge"></span>
+                        <span class="appmenu-leaf-label">Upload Maps</span>
+                    `;
+                    liUpload.onclick = function() {
+                        window.open('https://arquivos.difft.com.br/login?redirect=/files/', '_blank');
+                    };
+
+                    // Lógica de Inserção (Abaixo de Settings)
+                    const labels = Array.from(menuList.querySelectorAll('.appmenu-leaf-label'));
+                    const settingsLabel = labels.find(el => el.textContent.trim() === 'Settings');
+
+                    if (settingsLabel) {
+                        settingsLabel.closest('li').after(liUpload);
+                    } else {
+                        menuList.appendChild(liUpload);
+                    }
+                }
+
+                // --- BOTÃO 2: QWC ADMIN (NOVO) ---
+                if (!document.getElementById('btn-qwcadmin')) {
+                    const liAdmin = document.createElement('li');
+                    liAdmin.id = 'btn-qwcadmin';
+                    liAdmin.className = 'appmenu-leaf';
+                    // Usando ícone de cadeado (lock) ou engrenagem (cog) se preferir
+                    liAdmin.innerHTML = `
+                        <span class="icon icon-lock icon_xlarge"></span>
+                        <span class="appmenu-leaf-label">QWC Admin</span>
+                    `;
+                    liAdmin.onclick = function() {
+                        window.open('https://qwc.difft.com.br/qwc_admin', '_blank');
+                    };
+
+                    // Lógica de Inserção (Sempre abaixo do Upload, para manter a ordem)
+                    const uploadBtn = document.getElementById('btn-filebrowser');
+                    if (uploadBtn) {
+                        uploadBtn.after(liAdmin);
+                    } else {
+                        // Fallback caso o botão de upload não exista por algum motivo
+                        menuList.appendChild(liAdmin);
+                    }
+                }
+            }
+
+            // --- CORREÇÃO DO TRAVAMENTO (THROTTLE) ---
+            let isThrottled = false;
+            const observer = new MutationObserver(function(mutations) {
+                if (isThrottled) return;
+                
+                isThrottled = true;
+                setTimeout(() => {
+                    injectButtons(); // Chama a função que injeta ambos
+                    isThrottled = false;
+                }, 300);
+            });
+
+            observer.observe(document.body, { childList: true, subtree: true });
+        });
         </script>
     </head>
     <body>
@@ -62,5 +112,4 @@
         <div id="container"></div>
         <script src="dist/QWC2App.js"></script>
     </body>
-
 </html>

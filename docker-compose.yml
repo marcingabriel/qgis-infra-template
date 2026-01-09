@@ -42,7 +42,7 @@ services:
       <<: *qwc-service-variables
 
   # ----------------------------------------------------------------
-  # 2. SEUS COMPONENTES (Integração)
+  # 2. Integração com FileBrowser para Gerenciamento de Projetos
   # ----------------------------------------------------------------
   
   # Seu banco de dados de Mapas (Geodata)
@@ -59,7 +59,7 @@ services:
     networks:
       - qwc_internal_net # Precisa estar na mesma rede para o QGIS Server ver
 
-  # Seu Gerenciador de Arquivos
+  # Gerenciador de Arquivos
   qgis-filemanager:
     image: filebrowser/filebrowser:latest
     container_name: qgis_filemanager
@@ -74,7 +74,7 @@ services:
 
 
 # ----------------------------------------------------------------
-  # 4. AUTOMAÇÃO (Sidecar)
+  # 3. AUTOMAÇÃO BOT PARA PROCESSAR PROJETOS QGIS
   # ----------------------------------------------------------------
   qgis-automator:
     image: alpine:latest
@@ -87,7 +87,7 @@ services:
     networks:
       - qwc_internal_net
   # ----------------------------------------------------------------
-  # 3. SERVIÇOS QWC (Configurados para ler seus arquivos)
+  # 4. SERVIÇOS QWC 
   # ----------------------------------------------------------------
 
   qwc-qgis-server:
@@ -170,7 +170,7 @@ services:
     volumes:
       - ./volumes/config:/srv/qwc_service/config:ro
 
-  # Gateway Interno (Nginx do QWC)
+  # 5. Gateway Interno (Nginx do QWC)
   qwc-api-gateway:
     image: nginx:1.27
     container_name: qwc_api_gateway
