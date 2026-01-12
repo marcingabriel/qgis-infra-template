@@ -5,8 +5,6 @@
 
 Documentação Técnica + Tutorial de Uso para Cliente
 
----
-
 ## 1. Visão Geral
 
 Esta aplicação disponibiliza **publicação automática de projetos QGIS na Web**, utilizando **QGIS Server + QWC2 + FileBrowser**, com:
@@ -130,8 +128,8 @@ O sistema do QGIS usa o **nome do arquivo** como identificador único do mapa.
 
 ### No computador local:
 
-1. Crie uma pasta com o nome do mapa
-2. Coloque o `.qgs` ou `.qgz`  e todos os dados dentro
+1. Crie uma pasta com o nome do mapa 
+2. Coloque o `.qgs` ou `.qgz`  e todos os dados dentro (Caso seja mapa criado no QGIS DESKTOP garanta o topico 4!)
 3. Copacte tudo em um .zip
 
 ### No servidor (FileBrowser):
@@ -141,13 +139,18 @@ O sistema do QGIS usa o **nome do arquivo** como identificador único do mapa.
 3. Crie a pasta do mapa
 4. Faça upload dos arquivos ou do .zip.
 
----
-
 ### No QGIS WEB:
 
 1. Acesse o o painel ADMIN.
-2. Na aba 'x' aperte 'x'
+2. Na aba 'HOME' aperte 'Generate service configuration'
 3. Verifique na pagina principal de o mapa aparece em 'theme'
+
+> **Confirmação no Painel:**
+> ![Novo mapa aparecendo na interface principal](assets\qwcadmin.png)
+> *O novo mapa deve aparecer na aba 'theme' dentro no menu*
+
+> **Acesso ao FileBrowser e Painel ADMIN**
+> ![Demonstração](assets\acesso.png)
 
 ---
 
@@ -162,9 +165,7 @@ O sistema possui um **bot automático** que:
 
 ---
 
----
-
-## 12. Boas Práticas (Resumo para o Cliente)
+## 8. Boas Práticas 
 
 ✔ Sempre usar caminhos relativos
 ✔ Sempre criar uma pasta por mapa
