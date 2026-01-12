@@ -146,11 +146,11 @@ O sistema do QGIS usa o **nome do arquivo** como identificador único do mapa.
 3. Verifique na pagina principal de o mapa aparece em 'theme'
 
 > **Confirmação no Painel:**
-> ![Novo mapa aparecendo na interface principal](assets\qwcadmin.png)
+> ![Novo mapa aparecendo na interface principal](assets/qwcadmin.png)
 > *O novo mapa deve aparecer na aba 'theme' dentro no menu*
 
 > **Acesso ao FileBrowser e Painel ADMIN**
-> ![Demonstração](assets\acesso.png)
+> ![Demonstração](assets/qwcadmin.png)
 
 ---
 
