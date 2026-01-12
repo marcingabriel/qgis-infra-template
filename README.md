@@ -150,7 +150,7 @@ O sistema do QGIS usa o **nome do arquivo** como identificador único do mapa.
 > *O novo mapa deve aparecer na aba 'theme' dentro no menu*
 
 > **Acesso ao FileBrowser e Painel ADMIN**
-> ![Demonstração](assets/qwcadmin.png)
+> ![Demonstração](assets/acesso.png)
 
 ---
 
